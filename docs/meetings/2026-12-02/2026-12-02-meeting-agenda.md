@@ -79,10 +79,10 @@ Confirm owners, next actions, target dates, and the focus of the next meeting.
 
 - **Project Board:** https://github.com/users/tsayles/projects/5
 - **GitHub Issues:** https://github.com/tsayles/field-day-2027/issues
-- [November 18 meeting agenda](2026-11-18-meeting-agenda.md)
-- [November 18 meeting summary and action items](2026-11-18-meeting-notes.md)
-- [November 21 membership update deck](presentations/2026-11-21-membership-field-day-update.pdf)
-- [Meeting schedule and notes folder](README.md)
+- [November 18 meeting agenda](../2026-11-18/2026-11-18-meeting-agenda.md)
+- [November 18 meeting summary and action items](../2026-11-18/2026-11-18-meeting-notes.md)
+- [November 21 membership update deck](../2026-11-21/presentations/2026-11-21-membership-field-day-update.pdf)
+- [Meeting schedule and notes folder](../README.md)
 
 ---
 

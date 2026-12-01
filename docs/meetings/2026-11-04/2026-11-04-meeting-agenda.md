@@ -1,16 +1,3 @@
-# Field Day Committee Meeting Agenda — Nov 4, 2026 (As Sent)
-
-**Date Sent:** Monday, November 2, 2026 at 11:18 PM PT  
-**To:** FieldDay@mkarc.groups.io  
-**From:** Tom Sayles (KE4HET)  
-**Subject:** Field Day Committee Meeting Agenda - 2026-11-04
-
----
-
-Here's an agenda for this weeks Field Day committee meeting. If you are not able to make the call please reply with your Apologies / Regrets.
-
----
-
 # Field Day Committee Meeting Agenda — Scrum Format
 
 **Sprint:** Sprint 1 (Issue Triage & Volunteer Recruitment)  
@@ -59,7 +46,7 @@ Here's an agenda for this weeks Field Day committee meeting. If you are not able
 Triage 2026 AAR feedback and establish Sprint 1 work items.
 
 **Items to review:**
-- [2026 After-Action Review](../debrief/aar-mk-2026-field-day-discussion.md) (35+ improvement ideas)
+- [2026 After-Action Review](../../debrief/aar-mk-2026-field-day-discussion.md) (35+ improvement ideas)
 - [GitHub Project Board — Field Day 2027](https://github.com/users/tsayles/projects/5)
 - Feedback categories to prioritize this sprint
 
@@ -104,11 +91,11 @@ Confirm who's doing what and next steps.
 
 ## Links
 
-- **2026 AAR:** [aar-mk-2026-field-day-discussion.md](../debrief/aar-mk-2026-field-day-discussion.md)
-- **Oct 17 Membership Meeting Notes:** [2026-10-17-membership-meeting-fd-leadership-notes.md](2026-10-17-membership-meeting-fd-leadership-notes.md)
+- **2026 AAR:** [aar-mk-2026-field-day-discussion.md](../../debrief/aar-mk-2026-field-day-discussion.md)
+- **Oct 17 Membership Meeting Notes:** [2026-10-17-membership-meeting-fd-leadership-notes.md](../2026-10-17/2026-10-17-membership-meeting-fd-leadership-notes.md)
 - **Project Board:** https://github.com/users/tsayles/projects/5
 - **GitHub Issues:** https://github.com/tsayles/field-day-2027/issues
-- **Meeting Notes Folder:** [docs/meetings/](.//)
+- **Meeting Notes Folder:** [docs/meetings/](../)
 
 ---
 

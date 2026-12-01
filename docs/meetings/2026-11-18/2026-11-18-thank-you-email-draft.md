@@ -13,8 +13,8 @@ Thank you to everyone who joined Wednesday's planning call. We made progress on 
 
 **Meeting notes**
 
-- [November 18 meeting notes](https://github.com/tsayles/field-day-2027/blob/2026-11-18-meeting/docs/meetings/2026-11-18-meeting-notes.md)
-- [Saturday's Field Day update slides (PDF)](https://github.com/tsayles/field-day-2027/blob/2026-11-18-meeting/docs/meetings/presentations/2026-11-21-membership-field-day-update.pdf)
+- [November 18 meeting notes](https://github.com/tsayles/field-day-2027/blob/main/docs/meetings/2026-11-18/2026-11-18-meeting-notes.md)
+- [Saturday's Field Day update slides (PDF)](https://github.com/tsayles/field-day-2027/blob/main/docs/meetings/2026-11-21/presentations/2026-11-21-membership-field-day-update.pdf)
 
 **Highlights and follow-up**
 
