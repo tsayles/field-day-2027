@@ -17,8 +17,7 @@ plugs that require two hands to mate and unmate.** Two favorable features were
 found: **strain relief on the long cable assembly and adequate pigtail length.**
 
 All 13 photographs taken during the inspection were reviewed; 12 are included
-and individually captioned below. One blurred frame with no usable equipment
-detail was excluded.
+and individually captioned below.
 
 Related records: [rotator rehabilitation issue #6](https://github.com/tsayles/field-day-2027/issues/6),
 [repair and test records in issue #39](https://github.com/tsayles/field-day-2027/issues/39),
@@ -174,8 +173,7 @@ Dust and wear are visible.
 ## Image provenance
 
 Source: the `as_found_rotator_images` folder, containing 13 JPEGs. The 12
-repository copies retain their original filenames; one blurred frame with no
-usable equipment detail was excluded. Original capture metadata records
+repository copies retain their original filenames. Original capture metadata records
 November 29, 2026, from 20:56:43 through 21:01:36; no timezone is asserted.
 Source images were left unchanged.
 
