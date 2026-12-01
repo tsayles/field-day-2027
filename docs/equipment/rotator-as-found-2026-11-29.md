@@ -13,7 +13,8 @@ electrical or functional tests were performed.
 
 The 20 m rotator is **mislabeled "VHF"** and **one of its four yellow mounting
 standoffs is missing**. A black-taped spacer and separate bolt occupy that
-position. The base has mixed ring, spade, and bare-wire terminations. The
+position. The base has mixed ring, spade, and bare-wire terminations, and the
+rotator-side pigtail has no strain relief where it enters the base. The
 exposed Molex-style plugs take two hands to mate and unmate. The long cable
 has separate strain relief, and the pigtails have adequate length for handling.
 
@@ -30,6 +31,7 @@ provides broader context; this inspection covers only one system.
 | **Issue: mixed rotator-base terminations** | [Photo 2](#photo-2): `IMG20261129205722`. | Ring terminals, spade terminals, and bare-wire connections are used together on the rotator-base screw-terminal strip. Red-insulated crimp terminals and exposed conductor are present. |
 | **Issue: exposed 9-pin Molex connectors** | Connector faces in photos [4](#photo-4), [5](#photo-5), and [10](#photo-10); wire entries in photos [3](#photo-3), [6](#photo-6), and [11](#photo-11). | The connectors hang free on the cable ends with no enclosure, protective caps, boots, or sealing at the wire entries. Mating faces and contacts are open when disconnected. |
 | **Issue: two-handed mating and unmating** | Handling during inspection; free-hanging housings shown in photos [3](#photo-3), [4](#photo-4), [10](#photo-10), and [11](#photo-11). | Neither connector half is mounted or supported, so both halves must be held to mate or separate the plugs. |
+| **Issue: no strain relief on rotator-side pigtail** | Photos [2](#photo-2), [14](#photo-14), and [15](#photo-15); compare the controller jacket clamp in [photo 9](#photo-9). | The black pigtail cable runs unsecured to the rotator-base terminal strip. No clamp, grommet, or tie anchors its jacket to the casting, so pulls on the pigtail are carried by the conductors and terminations. |
 | **Issue: one original mounting standoff missing** | [Photo 14](#photo-14) shows the four positions; [photo 15](#photo-15) shows the substitute. | Three yellow standoffs remain. Each has a threaded stud at the casting end and a threaded hole at the free end. The fourth position has an unthreaded through-hole spacer wrapped in black tape, with a separate bolt through it. |
 | **Issue: incorrect band label** | [Photo 13](#photo-13) shows the housing label. | This is the 20 m station's rotator. The yellow tape on its housing reads "VHF" repeatedly, not "20 m." |
 | **Good: long-cable strain relief** | [Photo 7](#photo-7). | A wire-mesh cable grip with a support loop and snap hook provides an attachment point that carries cable weight independently of the electrical connector. |
@@ -199,7 +201,8 @@ north-direction marking.
 
 **`IMG20261130191656.jpg`** - The whole base is visible. Three yellow
 standoffs project from the casting; the fourth mounting hole, at upper right
-in this view, is open.
+in this view, is open. The black pigtail runs loose to the terminal strip with
+no clamp on its jacket.
 
 <a id="photo-15"></a>
 ### Photo 15 - Black-taped through-hole spacer in the fourth position
