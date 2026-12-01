@@ -38,36 +38,26 @@ That is a family rating, not a confirmed rating for the old contacts or cable:
 their exact terminal part numbers, wire gauge, condition, and loading have not
 been verified.
 
-The larger Standard .093-inch family has a different **5.03 mm pitch** and
-different limits; its ratings vary with the terminal and housing. It is not
-the working identification used here
-([Molex nine-circuit .093-inch housing](https://www.molex.com/en-us/products/part-detail/03092092)).
+## Proposed 9-pin IP68 SP20/SP21 connectors
 
-## Proposed IP68 SP20/SP21 connectors
-
-"SP20" and "SP21" alone do not identify a manufacturer or an exact connector
-variant. Published current values differ by supplier, pin count, contact size,
-and part number. For example, one seller's [SP20 panel-connector
-listing](https://ampul.eu/en/circular-and-waterproof-connectors/6262-9670-sp20-panel-mount-ip68-waterproof-cable-connector)
-lists **25 A** for 2–5-pin versions, **10 A** for 6–7-pin versions, and **5 A**
-for 9–14-pin versions. A separate [SP21 series
-catalog](https://docs.rs-online.com/ee85/0900766b815dd04f.pdf) lists multiple
-contact configurations with ratings ranging from **5 A to 30 A**. These are
-published figures for those catalog families, not a rating for a selected
-rotator connector.
+The comparison here is limited to nine-pin versions. One seller's [SP20
+panel-connector listing](https://ampul.eu/en/circular-and-waterproof-connectors/6262-9670-sp20-panel-mount-ip68-waterproof-cable-connector)
+lists **5 A** for its 9-14-pin versions, including the nine-pin option. A
+[Renhotec SP21 nine-pin datasheet](https://assets.renhotec.com/SP-Series-Connector/SP2112-S9+SP2110-P9.pdf)
+for part numbers SP2112-S9 and SP2110-P9 lists a **5 A rated current**. These
+are source-specific ratings, not confirmation of the connector selected for
+the rotator.
 
 The proposed connector's applicable current rating remains **unconfirmed**
-until its manufacturer, complete part number, pin count, and contacts are
-selected and the manufacturer's data sheet is checked for contact rating,
-wire-size range, and operating conditions. Do not apply a maximum for one
-pin-count option to a different configuration, or treat a per-contact maximum
-as an all-contacts-loaded rating without supporting data.
+until its manufacturer, complete part number, and contacts are selected and
+the manufacturer's data sheet is checked for contact rating, wire-size range,
+and operating conditions. Do not assume the listed rating applies to every
+contact simultaneously without supporting data.
 
 ## References
 
 - [Telex/Hy-Gain CD-45-II Owner's Manual, PN 801930-2](https://www.radiomanual.eu/schemi/ACC_rotator/Hy-gain_CD-45-II_user.pdf)
 - [Molex 03-06-2092 nine-circuit housing listing](https://www.mouser.com/en/ProductDetail/Molex/03-06-2092)
 - [Molex Standard .062 connector-family listing](https://www.mouser.com/new/molex/molex-standard-062-connectors/)
-- [Molex 03-09-2092 nine-circuit housing](https://www.molex.com/en-us/products/part-detail/03092092)
-- [Example SP20 IP68 family listing](https://ampul.eu/en/circular-and-waterproof-connectors/6262-9670-sp20-panel-mount-ip68-waterproof-cable-connector)
-- [Example SP21 family catalog](https://docs.rs-online.com/ee85/0900766b815dd04f.pdf)
+- [Example nine-pin SP20 IP68 listing](https://ampul.eu/en/circular-and-waterproof-connectors/6262-9670-sp20-panel-mount-ip68-waterproof-cable-connector)
+- [Renhotec SP21 nine-pin datasheet, SP2112-S9 and SP2110-P9](https://assets.renhotec.com/SP-Series-Connector/SP2112-S9+SP2110-P9.pdf)
