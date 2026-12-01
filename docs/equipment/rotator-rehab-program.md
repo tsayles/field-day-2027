@@ -64,3 +64,11 @@ serves as technical advisor and quality assurance.
 - Recorded full functional bench-test results for each rehabilitated system.
 - A laminated ground assembly and testing procedure sized for the controller
   boxes.
+
+## CD-45-II equipment manual
+
+[Telex/Hy-Gain CD-45-II Rotator System Owner's Manual (PDF)](https://www.radiomanual.eu/schemi/ACC_rotator/Hy-gain_CD-45-II_user.pdf)
+(PN 801930-2, May 11, 1990). Chapter 1, section II (printed page 1) rates the
+motor at **2.25 A at 24 VAC**. This is not a peak-current rating or the current
+capacity of the installed cable. The same section gives maximum cable resistance
+by terminal; section V covers wiring and checkout.
