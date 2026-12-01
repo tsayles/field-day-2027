@@ -15,10 +15,11 @@ useful features: **the long cable's strain relief and the service length of the
 pigtails.** Improve the connections without losing those practical advantages.
 
 This is a photographic baseline, not a functional test or a diagnosis of the
-Field Day failures. All 13 supplied images are included and individually
-captioned below. The two-handed handling difficulty and favorable assessment
-of pigtail length are the owner's observations; still photographs cannot
-demonstrate mating effort or establish exact cable lengths.
+Field Day failures. All 13 supplied images were reviewed; 12 useful images are
+included and individually captioned below. One blurred frame with no usable
+equipment detail was excluded. The two-handed handling difficulty and
+favorable assessment of pigtail length are the owner's observations; still
+photographs cannot demonstrate mating effort or establish exact cable lengths.
 
 Related work: [rotator rehabilitation issue #6](https://github.com/tsayles/field-day-2027/issues/6),
 [repair and test records in issue #39](https://github.com/tsayles/field-day-2027/issues/39),
@@ -57,8 +58,8 @@ assignments, contact ratings, and interchangeability remain unverified.
 No continuity, insulation, contact-retention, voltage-drop, motor, brake, or
 position-indication tests accompanied the photographs. Surface dirt, wear, and
 discoloration are visible, but do not by themselves establish electrical
-failure or its cause. [Photo 6](#photo-6) is motion-blurred;
-[photo 12](#photo-12) has no usable equipment detail.
+failure or its cause. [Photo 6](#photo-6) is motion-blurred and provides
+limited detail.
 
 ## Captioned photo record
 
@@ -185,16 +186,7 @@ controller for handling. Retain that reach while supporting the jacket and
 protecting the wire-entry area.
 
 <a id="photo-12"></a>
-### Photo 12 - Unusable equipment view
-
-[![Blurred frame dominated by clothing and fingers with no assessable rotator detail](images/rotator-as-found-2026-11-29/IMG20261129210104.jpg)](images/rotator-as-found-2026-11-29/IMG20261129210104.jpg)
-
-**`IMG20261129210104.jpg`** - This blurred frame shows clothing and fingers, with
-no assessable rotator-system detail. It is retained and captioned for
-completeness, but is not used as evidence for any condition finding.
-
-<a id="photo-13"></a>
-### Photo 13 - Controller front panel
+### Photo 12 - Controller front panel
 
 [![Hy-gain controller front with direction meter, calibration knob, power control, and direction and brake controls](images/rotator-as-found-2026-11-29/IMG20261129210136.jpg)](images/rotator-as-found-2026-11-29/IMG20261129210136.jpg)
 
@@ -229,12 +221,14 @@ does not mark the system ready for service.
 ## Image provenance
 
 Source: the supplied `as_found_rotator_images` folder, containing 13 JPEGs.
-Original capture metadata records November 29, 2026, from 20:56:43 through
-21:01:36; no timezone is asserted. The originals were left unchanged.
+The 12 repository copies retain their original filenames; one blurred frame
+with no usable equipment detail was excluded. Original capture metadata
+records November 29, 2026, from 20:56:43 through 21:01:36; no timezone is
+asserted. Source images were left unchanged.
 
 Repository copies retain the full frame and aspect ratio, with orientation
 applied before resizing. Each has a maximum edge of **2,000 pixels**, encoded
 as an optimized progressive JPEG at quality 85. EXIF metadata was removed
-from the copies. Total image storage decreased from **182.47 MB to 4.38 MB**
-(decimal units). All filenames are preserved; no sharpening, retouching, or
-generated visual content was added.
+from the copies. The 12 included copies total approximately **4.14 MB**
+(decimal units). No sharpening, retouching, or generated visual content was
+added.
