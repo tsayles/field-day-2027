@@ -10,7 +10,9 @@ observations for one system. Program-wide work and repair/test records are
 tracked in [issue #6](https://github.com/tsayles/field-day-2027/issues/6) and
 [issue #39](https://github.com/tsayles/field-day-2027/issues/39). The
 [December 1, 2026 board deck](rotator-rehab-board-approval-2026-12-01.odp)
-provides the program background.
+provides the program background. See the [rotator electrical and connector
+reference](rotator-electrical-reference.md) for the CD-45-II manual and
+connector-current notes.
 
 ## Program activities
 
@@ -64,11 +66,3 @@ serves as technical advisor and quality assurance.
 - Recorded full functional bench-test results for each rehabilitated system.
 - A laminated ground assembly and testing procedure sized for the controller
   boxes.
-
-## CD-45-II equipment manual
-
-[Telex/Hy-Gain CD-45-II Rotator System Owner's Manual (PDF)](https://www.radiomanual.eu/schemi/ACC_rotator/Hy-gain_CD-45-II_user.pdf)
-(PN 801930-2, May 11, 1990). Chapter 1, section II (printed page 1) rates the
-motor at **2.25 A at 24 VAC**. This is not a peak-current rating or the current
-capacity of the installed cable. The same section gives maximum cable resistance
-by terminal; section V covers wiring and checkout.
