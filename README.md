@@ -149,7 +149,7 @@ nationally**.
 ## Useful Links
 
 - [Club presentation template and example](templates/club-presentation/README.md)
-- [Rotator as-found condition report and photos (November 29, 2026)](docs/equipment/rotator-as-found-2026-11-29.md)
+- [Rotator as-found condition report and photos (November 29 and 30, 2026)](docs/equipment/rotator-as-found-2026-11-29.md)
 - [ARRL Field Day Rules](https://www.arrl.org/field-day)
 - [ARRL Field Day Locator](http://www.arrl.org/field-day-locator)
 - [Fort Flagler State Park](https://parks.wa.gov/find-parks/state-parks/fort-flagler-historical-state-park)

@@ -1,23 +1,21 @@
 # Rotator system: as-found condition report
 
-**Inspection date:** November 29, 2026
+**Inspection dates:** November 29 and 30, 2026
 
 **Report date:** November 30, 2026
 
-**Scope:** One rotator, its controller, pigtails, and long cable assembly.
+**Scope:** The 20 m rotator, its controller, pigtails, and long cable assembly.
 
 **Method:** Visual and hands-on inspection, documented with photographs. No
 electrical or functional tests were performed.
 
 ## Summary
 
-The inspection found three deficiencies: **mixed ring, spade, and bare-wire
-terminations at the rotator base; exposed 9-pin Molex-style connectors; and
-plugs that require two hands to mate and unmate.** Two favorable features were
-found: **strain relief on the long cable assembly and adequate pigtail length.**
-
-All 13 photographs taken during the inspection were reviewed; 12 are included
-and individually captioned below.
+The 20 m rotator is **mislabeled "VHF"** and **one of its four yellow mounting
+standoffs is missing**. A black-taped spacer and separate bolt occupy that
+position. The base has mixed ring, spade, and bare-wire terminations. The
+exposed Molex-style plugs take two hands to mate and unmate. The long cable
+has separate strain relief, and the pigtails have adequate length for handling.
 
 Related records: [rotator rehabilitation issue #6](https://github.com/tsayles/field-day-2027/issues/6),
 [repair and test records in issue #39](https://github.com/tsayles/field-day-2027/issues/39),
@@ -30,8 +28,10 @@ provides broader context; this inspection covers only one system.
 | Finding | Evidence | Observed condition |
 |---|---|---|
 | **Issue: mixed rotator-base terminations** | [Photo 2](#photo-2): `IMG20261129205722`. | Ring terminals, spade terminals, and bare-wire connections are used together on the rotator-base screw-terminal strip. Red-insulated crimp terminals and exposed conductor are present. |
-| **Issue: exposed 9-pin Molex connectors** | Connector faces in photos [4](#photo-4), [5](#photo-5), and [10](#photo-10); wire-entry areas in photos [3](#photo-3) and [11](#photo-11). | The connectors hang free on the cable ends with no enclosure, protective caps, boots, or sealing at the wire entries. Mating faces and contacts are open when disconnected. |
+| **Issue: exposed 9-pin Molex connectors** | Connector faces in photos [4](#photo-4), [5](#photo-5), and [10](#photo-10); wire entries in photos [3](#photo-3), [6](#photo-6), and [11](#photo-11). | The connectors hang free on the cable ends with no enclosure, protective caps, boots, or sealing at the wire entries. Mating faces and contacts are open when disconnected. |
 | **Issue: two-handed mating and unmating** | Handling during inspection; free-hanging housings shown in photos [3](#photo-3), [4](#photo-4), [10](#photo-10), and [11](#photo-11). | Neither connector half is mounted or supported, so both halves must be held to mate or separate the plugs. |
+| **Issue: one original mounting standoff missing** | [Photo 14](#photo-14) shows the four positions; [photo 15](#photo-15) shows the substitute. | Three yellow standoffs remain. Each has a threaded stud at the casting end and a threaded hole at the free end. The fourth position has an unthreaded through-hole spacer wrapped in black tape, with a separate bolt through it. |
+| **Issue: incorrect band label** | [Photo 13](#photo-13) shows the housing label. | This is the 20 m station's rotator. The yellow tape on its housing reads "VHF" repeatedly, not "20 m." |
 | **Good: long-cable strain relief** | [Photo 7](#photo-7). | A wire-mesh cable grip with a support loop and snap hook provides an attachment point that carries cable weight independently of the electrical connector. |
 | **Good: pigtail length** | Handling during inspection; routing and slack visible in photos [3](#photo-3), [8](#photo-8), [9](#photo-9), and [11](#photo-11). | The pigtails place the connectors far enough from the equipment terminals to be handled without working directly at the terminals. Lengths were not measured. |
 
@@ -47,14 +47,28 @@ The connectors described as "9-pin Molex" have **nine housing positions**. On
 each mating face examined, eight positions are populated and one is vacant.
 The manufacturer, connector series, and pin assignments were not identified.
 
+### Yellow mounting standoff: size estimates
+
+These are tape estimates for a **remaining yellow standoff**, not the
+black-taped substitute.
+
+| Feature | Approximate size | Basis |
+|---|---|---|
+| Exposed body length, excluding stud | 7/8 to 1 in (22 to 25 mm) | In [photo 16](#photo-16) the hook is at the casting and the free end is near the 1-inch mark. The tape is beside the body, not on its centerline. |
+| Body outside diameter | 5/8 in (16 mm) | In [photo 17](#photo-17) the hook is at one rim and the opposite rim is near the 5/8-inch tick. |
+| Visible threaded opening | About 1/4 in across (6 mm) | In [photo 18](#photo-18) the opening spans roughly that distance on the adjacent scale. This is the visible opening, not a nominal thread size. |
+
+The angled views and the offset between the tape and the part limit precision.
+The stud is inside the casting; its length and diameter are not visible.
+Neither thread pitch nor tapped-hole depth was determined.
+
 ### Not determined by this inspection
 
 No continuity, insulation, contact-retention, voltage-drop, motor, brake, or
 position-indication tests were performed. Screw tightness, crimp quality,
 internal mechanism condition, conductor pinout, and cable and pigtail lengths
 were not determined. Surface dirt, wear, and discoloration are visible; their
-electrical significance was not assessed. [Photo 6](#photo-6) is
-motion-blurred and provides limited detail.
+electrical significance was not assessed.
 
 ## Captioned photo record
 
@@ -106,22 +120,22 @@ exposed; no cap is present.
 with eight contacts and a vacant ninth position. The mating face is uncapped.
 
 <a id="photo-6"></a>
-### Photo 6 - Cable-end side view, limited detail
+### Photo 6 - Wire entries at both ends of the long cable
 
-[![Motion-blurred side view of a connector beside the coiled cable](images/rotator-as-found-2026-11-29/IMG20261129205952.jpg)](images/rotator-as-found-2026-11-29/IMG20261129205952.jpg)
+[![Both gray cable jackets stop short of the white connector housings](images/rotator-as-found-2026-11-30/IMG20261130191835.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191835.jpg)
 
-**`IMG20261129205952.jpg`** - Motion-blurred side view of the cable-end housing
-and wire breakout beside the cable coil. Individual crimps, contacts, and latch
-condition are not discernible.
+**`IMG20261130191835.jpg`** - Both ends are held side by side, wire entries
+toward the camera. Individual insulated conductors run from each gray jacket
+to the white housing with no boot covering either bundle.
 
 <a id="photo-7"></a>
 ### Photo 7 - Long cable with separate mechanical support
 
-[![Coiled gray cable with a wire-mesh support grip, loop, and snap hook](images/rotator-as-found-2026-11-29/IMG20261129210005.jpg)](images/rotator-as-found-2026-11-29/IMG20261129210005.jpg)
+[![Coiled gray cable with both loose connectors at the front and a snap hook and wire loop to the left](images/rotator-as-found-2026-11-30/IMG20261130191809.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191809.jpg)
 
-**`IMG20261129210005.jpg`** - The long cable assembly includes a wire-mesh grip
-and a support loop with a snap hook, providing an attachment point that carries
-cable weight rather than loading the plug.
+**`IMG20261130191809.jpg`** - Both connectors lie in front of the coil. To the
+left, the mesh grip, wire loop, and snap hook provide a separate attachment
+point for the cable weight.
 
 <a id="photo-8"></a>
 ### Photo 8 - Controller rear panel and identification
@@ -154,12 +168,11 @@ present.
 <a id="photo-11"></a>
 ### Photo 11 - Controller pigtail connector, wire-entry view
 
-[![Controller pigtail with exposed individual insulated wires between jacket and connector housing](images/rotator-as-found-2026-11-29/IMG20261129210101.jpg)](images/rotator-as-found-2026-11-29/IMG20261129210101.jpg)
+[![Controller pigtail resting on the case with colored wires visible at the open connector entries](images/rotator-as-found-2026-11-30/IMG20261130191620.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191620.jpg)
 
-**`IMG20261129210101.jpg`** - Side/rear view of the controller pigtail's white
-housing. Individual wires are exposed between the jacket and the housing, with
-no boot or sealed cable entry. The pigtail places the connector away from the
-controller.
+**`IMG20261130191620.jpg`** - The connector rests on the controller case.
+Colored wires enter separate cavities in the back of the plug; the gray
+jacket ends short of the housing.
 
 <a id="photo-12"></a>
 ### Photo 12 - Controller front panel
@@ -170,16 +183,70 @@ controller.
 power control, and clockwise, counterclockwise, and brake-release controls.
 Dust and wear are visible.
 
+<a id="photo-13"></a>
+### Photo 13 - Incorrect VHF label on the 20 m rotator
+
+[![Yellow tape marked VHF repeatedly on the rotator housing above a separate white direction label](images/rotator-as-found-2026-11-30/IMG20261130191638.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191638.jpg)
+
+**`IMG20261130191638.jpg`** - The yellow band label below the mast clamp reads
+"VHF" in alternating orientations. The white tape below it is a separate
+north-direction marking.
+
+<a id="photo-14"></a>
+### Photo 14 - Three yellow standoffs and the open fourth position
+
+[![Underside of the rotator with three yellow standoffs and an open hole at upper right](images/rotator-as-found-2026-11-30/IMG20261130191656.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191656.jpg)
+
+**`IMG20261130191656.jpg`** - The whole base is visible. Three yellow
+standoffs project from the casting; the fourth mounting hole, at upper right
+in this view, is open.
+
+<a id="photo-15"></a>
+### Photo 15 - Black-taped through-hole spacer in the fourth position
+
+[![Three yellow standoffs and a white spacer wrapped in black tape with a bolt projecting through it](images/rotator-as-found-2026-11-30/IMG20261130191943.jpg)](images/rotator-as-found-2026-11-30/IMG20261130191943.jpg)
+
+**`IMG20261130191943.jpg`** - With the substitute in place, the white end of
+the unthreaded spacer is visible beneath the black tape. A separate hex-head
+bolt passes through it. The three yellow standoffs have open threaded ends
+instead.
+
+<a id="photo-16"></a>
+### Photo 16 - Standoff body length from casting to free end
+
+[![Tape hook at the rotator base with the inch scale beside a yellow standoff](images/rotator-as-found-2026-11-30/IMG20261130192220.jpg)](images/rotator-as-found-2026-11-30/IMG20261130192220.jpg)
+
+**`IMG20261130192220.jpg`** - The tape runs alongside the installed body.
+The free end is close to the 1-inch mark; the stud inside the casting is not
+part of this reading.
+
+<a id="photo-17"></a>
+### Photo 17 - Standoff outside diameter
+
+[![Inch scale across the end of the yellow cylinder with the hook at the left rim](images/rotator-as-found-2026-11-30/IMG20261130192311.jpg)](images/rotator-as-found-2026-11-30/IMG20261130192311.jpg)
+
+**`IMG20261130192311.jpg`** - With the hook against the left rim, the right
+rim of the body falls near 5/8 inch on the upper scale.
+
+<a id="photo-18"></a>
+### Photo 18 - Threaded opening at the free end
+
+[![Close view of internal threads just above the tape graduations](images/rotator-as-found-2026-11-30/IMG20261130192258.jpg)](images/rotator-as-found-2026-11-30/IMG20261130192258.jpg)
+
+**`IMG20261130192258.jpg`** - Threads are visible inside the opening above
+the tape. The blade partly covers the opening; the photo shows neither its
+full depth nor the stud on the opposite end.
+
 ## Image provenance
 
-Source: the `as_found_rotator_images` folder, containing 13 JPEGs. The 12
-repository copies retain their original filenames. Original capture metadata records
-November 29, 2026, from 20:56:43 through 21:01:36; no timezone is asserted.
-Source images were left unchanged.
+Source: 25 JPEGs in `as_found_rotator_images`: 13 from November 29 and 12
+from November 30. The photo record includes nine from each inspection. Copies
+are grouped by date and retain their original filenames. Source images were
+left unchanged.
 
 Repository copies retain the full frame and aspect ratio, with orientation
 applied before resizing. Each has a maximum edge of **2,000 pixels**, encoded
 as an optimized progressive JPEG at quality 85. EXIF metadata was removed
-from the copies. The 12 included copies total approximately **4.14 MB**
+from the copies. The 18 included copies total approximately **6.05 MB**
 (decimal units). No sharpening, retouching, or generated visual content was
 added.
