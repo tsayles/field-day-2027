@@ -1,0 +1,92 @@
+# Field Day Committee Meeting Agenda — Scrum Format
+
+- **Sprint:** Sprint 1 (Issue Triage & Volunteer Recruitment)
+- **Meeting #:** 3
+- **Date:** 2026-12-02
+- **Time:** 8:00 PM PT (60 minutes)
+- **Location / Link:** [Zoom](https://us06web.zoom.us/j/89637241057?pwd=xU87LKT7eCb2ZSBzAkMlfWbLLwwA4L.1)
+- **Facilitator:** Tom Sayles, KE4HET
+- **Note-taker:** To be confirmed
+
+---
+
+## Sprint Context
+
+**Sprint Goal:** Review 2026 Field Day feedback, refine the work backlog, and continue recruiting the Field Day 2027 director and core volunteers.
+
+**Key Dates This Sprint:** November 4–December 16, 2026
+
+---
+
+## Attendees
+
+- To be confirmed
+
+## Apologies / Regrets
+
+- To be confirmed
+
+---
+
+## Agenda (60 minutes)
+
+### 1. Sprint Review (10 min)
+
+Review commitments and progress since the November 18 meeting, including outcomes from the November 21 membership meeting.
+
+**Focus questions:**
+- What is the current status of volunteer signup and the full list of jobs by shift ([#50](https://github.com/tsayles/field-day-2027/issues/50))?
+- What recruitment interest or follow-up came from the membership meeting?
+- What did the December 1 board meeting decide or request about the rotator rehabilitation plan ([#6](https://github.com/tsayles/field-day-2027/issues/6)) and water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))?
+- Which November 18 action items remain open, and are any blocked?
+
+### 2. Backlog Grooming (20 min)
+
+Review active Sprint 1 work, confirm priorities, and identify missing owners or dependencies.
+
+**Items to review:**
+- Volunteer jobs by shift and signup updates ([#50](https://github.com/tsayles/field-day-2027/issues/50)); online setup jobs ([#22](https://github.com/tsayles/field-day-2027/issues/22))
+- Leadership structure and band-captain responsibilities ([#27](https://github.com/tsayles/field-day-2027/issues/27)); Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43))
+- Low-manpower fallback operating plan ([#44](https://github.com/tsayles/field-day-2027/issues/44))
+- Visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)) and trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23))
+- Equipment proposal follow-up for the board, without treating discussion as purchase or modification approval ([#6](https://github.com/tsayles/field-day-2027/issues/6), [#14](https://github.com/tsayles/field-day-2027/issues/14))
+
+### 3. Sprint Planning (15 min)
+
+Set the next commitments through the December 16 meeting.
+
+**Decisions needed:**
+- What roles or shifts still need descriptions, owners, or recruitment follow-up?
+- Who owns the next steps and target dates for the highest-priority open issues?
+- What board or committee review is still needed for equipment proposals?
+- Which Sprint 1 outcomes should be completed or ready for review by December 16?
+
+### 4. Open Discussion (10 min)
+
+Questions, blockers, dependencies, and volunteer availability.
+
+**Discuss:**
+- Should raw Field Day meeting transcripts be publicly posted on GitHub? This question was not resolved at the November 18 meeting.
+- Any other risks, resource gaps, or changes needed to the meeting and reminder cadence?
+
+### 5. Decisions & Commitments (5 min)
+
+Confirm owners, next actions, target dates, and the focus of the next meeting.
+
+---
+
+## Links
+
+- **Project Board:** https://github.com/users/tsayles/projects/5
+- **GitHub Issues:** https://github.com/tsayles/field-day-2027/issues
+- [November 18 meeting agenda](2026-11-18-meeting-agenda.md)
+- [November 18 meeting summary and action items](2026-11-18-meeting-notes.md)
+- [November 21 membership update deck](presentations/2026-11-21-membership-field-day-update.pdf)
+- [Meeting schedule and notes folder](README.md)
+
+---
+
+## Next Meeting
+
+- **Date:** Wednesday, December 16, 2026 at 8:00 PM PT
+- **Sprint:** Sprint 1 (continued)
