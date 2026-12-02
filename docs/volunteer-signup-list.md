@@ -4,10 +4,10 @@
 | --- | --- |
 | As of | 2026-12-01 |
 | Total Volunteer Slots | 275 |
-| Confirmed Slots | 6 |
-| Confirmed Percent | 2.2% |
-| Tentative Slots | 23 |
-| Tentative Percent | 8.4% |
+| Confirmed Slots | 7 |
+| Confirmed Percent | 2.5% |
+| Tentative Slots | 22 |
+| Tentative Percent | 8.0% |
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | Thru July 2027 | GOTA Coordinator | George? | AE7G? |
 | Thru July 2027 | 15m Voice Station Lead | Phil? | K7PIA? |
 | Thru July 2027 | 20m Voice Station Lead | Robert? | KD7WNV? |
-| Thru July 2027 | 40m Voice Station Lead | Dean? | N7XS? |
+| Thru July 2027 | 40m Voice Station Lead | Dean Holtan | N7XS |
 | Thru July 2027 | Digital Station Lead | Bruce? | KK7MEH? |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel Coordinator | Scott | KC7SAG |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |

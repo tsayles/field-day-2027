@@ -20,7 +20,7 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | GOTA Coordinator | Tentative | George? (AE7G?) |
 | 15m Voice Station Lead | Tentative | Phil? (K7PIA?) |
 | 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |
-| 40m Voice Station Lead | Tentative | Dean? (N7XS?) |
+| 40m Voice Station Lead | Confirmed | Dean Holtan (N7XS) |
 | Digital Station Lead | Tentative | Bruce? (KK7MEH?) |
 | Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |
 | Potluck Coordinator | Confirmed | Scott (KC7SAG) |
@@ -34,10 +34,10 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 | Metric | Value |
 | --- | ---: |
 | Total Volunteer Slots | 275 |
-| Confirmed Slots | 6 |
-| Confirmed Percent | 2.2% |
-| Tentative Slots | 23 |
-| Tentative Percent | 8.4% |
+| Confirmed Slots | 7 |
+| Confirmed Percent | 2.5% |
+| Tentative Slots | 22 |
+| Tentative Percent | 8.0% |
 
 ## Setup Teams
 
