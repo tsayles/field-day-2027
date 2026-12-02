@@ -13,7 +13,7 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | Safety Officer 1 | Signed up | Ross Van Deen (W7ROV) |
 | Safety Officer 2 | Open | — |
 | Equipment Chair | Open | — |
-| Equipment Chair Helper | Tentative | Tom Sayles? (KE4HET?) |
+| Equipment Chair Helper | Signed up | Tom Sayles (KE4HET) |
 | Points Chair | Open | — |
 | Bonus Points Facilitator | Open | — |
 | CW Beach Coordinator | Tentative | Hal? (N7NW?) |
@@ -34,10 +34,10 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 | Metric | Value |
 | --- | ---: |
 | Total Volunteer Slots | 270 |
-| Confirmed Slots | 5 |
-| Confirmed Percent | 1.9% |
-| Tentative Slots | 24 |
-| Tentative Percent | 8.9% |
+| Confirmed Slots | 6 |
+| Confirmed Percent | 2.2% |
+| Tentative Slots | 23 |
+| Tentative Percent | 8.5% |
 
 ## Operating Stations
 

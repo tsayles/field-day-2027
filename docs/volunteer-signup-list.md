@@ -4,10 +4,10 @@
 | --- | --- |
 | As of | 2026-12-01 |
 | Total Volunteer Slots | 270 |
-| Confirmed Slots | 5 |
-| Confirmed Percent | 1.9% |
-| Tentative Slots | 24 |
-| Tentative Percent | 8.9% |
+| Confirmed Slots | 6 |
+| Confirmed Percent | 2.2% |
+| Tentative Slots | 23 |
+| Tentative Percent | 8.5% |
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | Thru July 2027 | Safety Officer 1 | Ross Van Deen | W7ROV |
 | Thru July 2027 | Safety Officer 2 |  |  |
 | Thru July 2027 | Equipment Chair |  |  |
-| Thru July 2027 | Equipment Chair Helper | Tom Sayles? | KE4HET? |
+| Thru July 2027 | Equipment Chair Helper | Tom Sayles | KE4HET |
 | Thru July 2027 | Points Chair |  |  |
 | Thru July 2027 | Bonus Points Facilitator |  |  |
 | Thru July 2027 | CW Beach Coordinator | Hal? | N7NW? |
