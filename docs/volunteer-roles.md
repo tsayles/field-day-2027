@@ -1,86 +1,77 @@
-# Field Day 2027 Volunteer Sign-Up Roles
+# Field Day 2027 Volunteer Roles
 
-**Source:** [MKARC Field Day 2027 Volunteer Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSdNkSygRRDbv0HmI0SfuBtOZ7w1RTAnQGbve2HpOGIMs1-4OA/viewform)
+## Leadership Needed
 
-**Planning draft:** [Expanded signup jobs and shifts](volunteer-signup-list.md) (proposed; not yet reflected in the form).
+**Field Day 2027 Director: OPEN.** The director coordinates and supports the team; the role does not mean doing every job alone.
 
----
+The roster also has open safety, equipment, points, and bonus-points leadership positions. Prior-year names marked `?` are candidates for follow-up, not confirmed 2027 commitments.
 
-## Critical Leadership Roles
+| Leadership role | Status | Volunteer |
+| --- | --- | --- |
+| **Field Day Director** | **Open** | — |
+| Assistant Director | Signed up | Tom Sayles (KE4HET) |
+| Safety Officer 1 | Signed up | Ross Van Deen (W7ROV) |
+| Safety Officer 2 | Open | — |
+| Equipment Chair | Open | — |
+| Equipment Chair Helper | Tentative | Tom Sayles? (KE4HET?) |
+| Points Chair | Open | — |
+| Bonus Points Facilitator | Open | — |
+| CW Beach Coordinator | Tentative | Hal? (N7NW?) |
+| GOTA Coordinator | Tentative | George? (AE7G?) |
+| 15m Voice Station Lead | Tentative | Phil? (K7PIA?) |
+| 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |
+| 40m Voice Station Lead | Tentative | Dean? (N7XS?) |
+| Digital Station Lead | Tentative | Bruce? (KK7MEH?) |
+| Wagon Wheel Coordinator | Signed up | Scott (KC7SAG) |
+| Potluck Coordinator | Signed up | Scott (KC7SAG) |
 
-- [ ] **Field Day 2027 Director** — Overall FD operation lead; final decision authority
-- [ ] **Assistant Director / Field Day Assistant** — Supports the director, keeps staffing and task visibility, and serves as backup leadership as needed
-- [ ] **Safety Officer #1** — On-site safety authority; performs safety checks, enforces site safety rules, and can halt unsafe activities
-- [ ] **Safety Officer #2** — On-site safety authority; performs safety checks, enforces site safety rules, and can halt unsafe activities
+The earlier roles list also identifies a Welcome Station Coordinator; this position is not yet a separate slot in the signup list.
 
----
+## Signup Overview
 
-## Coordination Roles (Leadership)
+**As of 2026-12-01.** Counts represent signup slots, not unique people. A named slot without `?` is counted as confirmed; a name or callsign with `?` is tentative. Signup does not by itself establish an official appointment.
 
-- [ ] **Friday Potluck Coordinator** — Organize Friday evening potluck at Wagon Wheel Campground
-- [ ] **Welcome Station Coordinator** — Lead welcome/check-in station activities
-- [ ] **Points Chair** — Track and manage Field Day scoring/points
-- [ ] **Equipment Chair** — Oversee equipment logistics and inventory
-- [ ] **CW Beach Coordinator** — Lead CW (Morse code) station setup and activities
-- [ ] **15 Meter Band Coordinator** — Lead 15m operating station
-- [ ] **20 Meter Band Coordinator** — Lead 20m operating station
-- [ ] **40 Meter Band Coordinator** — Lead 40m operating station
-- [ ] **Digital Station Coordinator** — Lead digital modes station
-
----
-
-## Setup & Logistics
-
-### Radio Camp Prep (Starting Monday of Radio Camp)
-- [ ] Assist with Wagon Wheel Campground coordination and site prep
-
-### Friday Setup (Pre-Field Day)
-- [ ] General setup crew — assist with staging equipment, running cables, setting up tents, and other site prep tasks
-- [ ] Tower setup ground crew — more physical work, including tower and antenna setup/grounding tasks
-
----
-
-## Friday Potluck
-- [ ] Assist with Friday evening potluck at Wagon Wheel Campground
-- [ ] Coordinate potluck (leadership role — see Coordination Roles above)
-
----
+| Metric | Value |
+| --- | ---: |
+| Total Volunteer Slots | 270 |
+| Confirmed Slots | 5 |
+| Confirmed Percent | 1.9% |
+| Tentative Slots | 24 |
+| Tentative Percent | 8.9% |
 
 ## Operating Stations
 
-### CW Station
-- [ ] **Operator** — Operate CW station during Field Day (11 AM Saturday – 11 AM Sunday)
-- [ ] **Assistant** — Assist with CW Beach activities
+Operating rows count operator, logger, control-operator, coach, and listed digital helper slots, not station leadership, setup, or verification. CW Beach has two unscheduled placeholder slots; its team manages its own schedule, so its total is not a complete shift plan.
 
-### Phone Station
-- [ ] **Operator** — Operate phone station during Field Day (11 AM Saturday – 11 AM Sunday)
+| Station | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 15m Voice | 24 | 0 | 0.0% | 1 | 4.2% |
+| 20m Voice | 24 | 0 | 0.0% | 1 | 4.2% |
+| 40m Voice | 24 | 0 | 0.0% | 1 | 4.2% |
+| Digital | 25 | 0 | 0.0% | 1 | 4.0% |
+| CW Beach | 2 | 0 | 0.0% | 0 | 0.0% |
+| GOTA | 24 | 0 | 0.0% | 2 | 8.3% |
 
-### Get On The Air (GOTA) Station
-- [ ] **Coordinator** — Lead GOTA station (leadership role — see Coordination Roles above)
-- [ ] **Assistant** — Assist with GOTA station activities
+## Setup and Teardown Teams
 
-### Band Stations (Coordinators listed above)
-- [ ] 15 Meter Band
-- [ ] 20 Meter Band
-- [ ] 40 Meter Band
-- [ ] Digital Modes
+These counts cover the proposed Friday setup and Sunday teardown shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside setup or teardown. Team subtotals partition each phase without overlap.
 
----
+| Phase / team | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Setup — Tower | 10 | 0 | 0.0% | 3 | 30.0% |
+| Setup — Antenna assembly | 8 | 0 | 0.0% | 0 | 0.0% |
+| Setup — Stations | 36 | 0 | 0.0% | 0 | 0.0% |
+| Setup — Visitor tent and HQ | 12 | 0 | 0.0% | 0 | 0.0% |
+| Setup — Shared site and logistics | 2 | 0 | 0.0% | 0 | 0.0% |
+| **Setup total** | **68** | **0** | **0.0%** | **3** | **4.4%** |
+| Teardown — Tower | 10 | 0 | 0.0% | 0 | 0.0% |
+| Teardown — Stations | 12 | 0 | 0.0% | 0 | 0.0% |
+| Teardown — Visitor tent and HQ | 4 | 0 | 0.0% | 0 | 0.0% |
+| Teardown — Shared site and logistics | 6 | 0 | 0.0% | 2 | 33.3% |
+| **Teardown total** | **32** | **0** | **0.0%** | **2** | **6.3%** |
 
-## Bonus Points Activities
+## Source and Follow-up
 
-- [ ] Assist with bonus points activities (message traffic, satellite contacts)
-
----
-
-## Teardown
-
-- [ ] Assist with teardown on Sunday starting at 11 AM
-
----
-
-## Status Legend
-
-- ✅ Assigned
-- ⏳ In Progress / Tentative
-- ❌ Needs Recruiter
+- [Detailed signup list and current snapshot](volunteer-signup-list.md) — proposed roles, shifts, and tentative assignments.
+- [Current volunteer signup form](https://docs.google.com/forms/d/e/1FAIpQLSdNkSygRRDbv0HmI0SfuBtOZ7w1RTAnQGbve2HpOGIMs1-4OA/viewform) — the proposed shift list is not yet reflected in the form.
+- Update this snapshot when signup slots or assignments change; confirm tentative volunteers and schedules with the committee and Scott.
