@@ -3,8 +3,8 @@
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
 | TBD | Field Day Director |  |  |
-| TBD | Assistant Director | Tom Sayles? | KE4HET? |
-| TBD | Safety Officer 1 |  |  |
+| TBD | Assistant Director | Tom Sayles | KE4HET |
+| TBD | Safety Officer 1 | Ross Van Deen | W7ROV |
 | TBD | Safety Officer 2 |  |  |
 | TBD | Equipment Chair |  |  |
 | TBD | Points Chair |  |  |
@@ -16,13 +16,13 @@
 | TBD | Digital Station Lead | Bruce? / Tom Sayles? | KK7MEH? / KE4HET? |
 | TBD | Wagon Wheel Coordinator | Scott | KC7SAG |
 | TBD | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
-| TBD | Potluck Coordinator |  |  |
-| TBD | Potluck Helper |  |  |
+| Friday June 25, evening (time TBD) | Potluck Coordinator | Scott | KC7SAG |
+| Friday June 25, evening (time TBD) | Potluck Helper | David Okrent? | W7DAO? |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Climber |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Ground Handler |  |  |
-| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 1 |  |  |
-| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 2 |  |  |
-| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 3 |  |  |
+| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 1 | Scott? | KC7SAG? |
+| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 2 | Tom Sayles? | KE4HET? |
+| Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 3 | David Okrent? | W7DAO? |
 | Friday June 25, 10:00 AM–2:00 PM | 15m Voice Antenna Assembler 1 |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | 15m Voice Antenna Assembler 2 |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | 20m Voice Antenna Assembler 1 |  |  |
@@ -86,7 +86,8 @@
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 1 |  |  |
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 2 |  |  |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |  |  |
-| TBD | Trailer Driver |  |  |
+| Thursday June 24–Sunday June 27, time TBD | Trailer Driver | Tom Sayles? | KE4HET? |
+| Thursday June 24–Sunday June 27, time TBD | Trailer Driver Alternate | Ross Van Deen? | W7ROV? |
 | Saturday June 26, time TBD | 15m Voice Station Verifier |  |  |
 | Saturday June 26, time TBD | 20m Voice Station Verifier |  |  |
 | Saturday June 26, time TBD | 40m Voice Station Verifier |  |  |
@@ -101,6 +102,8 @@
 | Saturday June 26, 11:00 AM–1:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Station Participant | David Okrent? | W7DAO? |
+| Saturday June 26, 11:00 AM–1:00 PM | Digital Station Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | 20m Voice Operator |  |  |
@@ -109,6 +112,9 @@
 | Saturday June 26, 1:00–3:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 1:00–3:00 PM | 20m Voice Station Participant | David Okrent? | W7DAO? |
+| Saturday June 26, 1:00–3:00 PM | Equipment Chair Helper | Tom Sayles? | KE4HET? |
+| Saturday June 26, 1:00–3:00 PM | GOTA Assistant | Ross Van Deen? | W7ROV? |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 3:00–5:00 PM | 20m Voice Operator |  |  |
@@ -117,6 +123,7 @@
 | Saturday June 26, 3:00–5:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 3:00–5:00 PM | 40m Voice Station Participant | David Okrent? | W7DAO? |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 5:00–7:00 PM | 20m Voice Operator |  |  |
@@ -125,6 +132,7 @@
 | Saturday June 26, 5:00–7:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 5:00–7:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 5:00–7:00 PM | GOTA Assistant | David Okrent? | W7DAO? |
 | Saturday June 26, 7:00–9:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 7:00–9:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 7:00–9:00 PM | 20m Voice Operator |  |  |
@@ -189,7 +197,7 @@
 | Sunday June 27, 9:00–11:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 9:00–11:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 9:00–11:00 AM | Digital Standby Operator |  |  |
-| Friday June 25, daylight after setup (time TBD) | Visitor Tent Ambassador |  |  |
+| Friday June 25, 2:00–6:00 PM | Visitor Tent Ambassador | Tom Sayles? | KE4HET? |
 | Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |  |  |
 | Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |  |  |
 | TBD | HQ Attendant |  |  |
@@ -211,8 +219,8 @@
 | Sunday June 27, 11:00 AM–3:00 PM | GOTA Teardown Helper |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Visitor Tent Teardown Helper |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | HQ Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Shared Site Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Equipment Packing Helper |  |  |
+| Sunday June 27, 11:00 AM–3:00 PM | Shared Site Teardown Helper | Scott? | KC7SAG? |
+| Sunday June 27, 11:00 AM–3:00 PM | Equipment Packing Helper | Tom Sayles? | KE4HET? |
 | Sunday June 27, 11:00 AM–3:00 PM | Trailer Loading Helper |  |  |
 | Sunday June 27, 3:00–7:00 PM | Tower Teardown Climber |  |  |
 | Sunday June 27, 3:00–7:00 PM | Tower Teardown Ground Handler |  |  |
