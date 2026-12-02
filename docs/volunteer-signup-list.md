@@ -3,19 +3,19 @@
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
 | TBD | Field Day Director |  |  |
-| TBD | Assistant Director |  |  |
+| TBD | Assistant Director | Tom Sayles? | KE4HET? |
 | TBD | Safety Officer 1 |  |  |
 | TBD | Safety Officer 2 |  |  |
 | TBD | Equipment Chair |  |  |
 | TBD | Points Chair |  |  |
-| TBD | CW Beach Coordinator |  |  |
-| TBD | GOTA Coordinator |  |  |
-| TBD | 15m Voice Station Lead |  |  |
-| TBD | 20m Voice Station Lead |  |  |
-| TBD | 40m Voice Station Lead |  |  |
-| TBD | Digital Station Lead |  |  |
-| TBD | Wagon Wheel Coordinator |  |  |
-| TBD | Wagon Wheel / Radio Camp Helper |  |  |
+| TBD | CW Beach Coordinator | Hal? | N7NW? |
+| TBD | GOTA Coordinator | George? | AE7G? |
+| TBD | 15m Voice Station Lead | Phil? | K7PIA? |
+| TBD | 20m Voice Station Lead | Robert? | KD7WNV? |
+| TBD | 40m Voice Station Lead | Dean? | N7XS? |
+| TBD | Digital Station Lead | Bruce? / Tom Sayles? | KK7MEH? / KE4HET? |
+| TBD | Wagon Wheel Coordinator | Scott | KC7SAG |
+| TBD | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
 | TBD | Potluck Coordinator |  |  |
 | TBD | Potluck Helper |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Climber |  |  |
