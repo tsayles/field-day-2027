@@ -86,9 +86,12 @@
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 1 |  |  |
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 2 |  |  |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |  |  |
-| Thursday June 24–Sunday June 27, time TBD | Equipment Trailer Driver | Tom Sayles? | KE4HET? |
-| Thursday June 24–Sunday June 27, time TBD | Tower Trailer Driver | Ross Van Deen? | W7ROV? |
-| Thursday June 24–Sunday June 27, time TBD | Alternate Trailer Driver |  |  |
+| By Thursday June 24, time TBD | Equipment Trailer Driver — Outbound | Tom Sayles? | KE4HET? |
+| By Thursday June 24, time TBD | Tower Trailer Driver — Outbound | Ross Van Deen? | W7ROV? |
+| By Thursday June 24, time TBD | Alternate Trailer Driver — Outbound |  |  |
+| Sunday June 27, after teardown (time TBD) | Equipment Trailer Driver — Return | Tom Sayles? | KE4HET? |
+| Sunday June 27, after teardown (time TBD) | Tower Trailer Driver — Return | Ross Van Deen? | W7ROV? |
+| Sunday June 27, after teardown (time TBD) | Alternate Trailer Driver — Return |  |  |
 | Saturday June 26, 9:00 AM | 15m Voice Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | 20m Voice Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | 40m Voice Station Verifier |  |  |
