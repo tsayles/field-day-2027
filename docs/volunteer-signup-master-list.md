@@ -282,9 +282,9 @@ This master list is the source of truth. See the [team-by-team list](volunteer-s
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 2 |  |  |
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 3 |  |  |
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 4 |  |  |
-| Off-season, time TBD | Rotator Maintenance Volunteer |  |  |
-| Off-season, time TBD | Antenna Maintenance Volunteer |  |  |
-| Off-season, time TBD | Tower Maintenance Volunteer |  |  |
-| Off-season, time TBD | Tent Maintenance Volunteer |  |  |
-| Off-season, time TBD | Cable and Connector Maintenance Volunteer |  |  |
-| Off-season, time TBD | General Equipment Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Rotator Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Antenna Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Tower Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Tent Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Cable and Connector Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | General Equipment Maintenance Volunteer |  |  |

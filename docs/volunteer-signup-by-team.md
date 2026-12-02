@@ -347,9 +347,9 @@ This is a derivative snapshot; update it whenever the master list changes. Propo
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
-| Off-season, time TBD | Rotator Maintenance Volunteer |  |  |
-| Off-season, time TBD | Antenna Maintenance Volunteer |  |  |
-| Off-season, time TBD | Tower Maintenance Volunteer |  |  |
-| Off-season, time TBD | Tent Maintenance Volunteer |  |  |
-| Off-season, time TBD | Cable and Connector Maintenance Volunteer |  |  |
-| Off-season, time TBD | General Equipment Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Rotator Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Antenna Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Tower Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Tent Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | Cable and Connector Maintenance Volunteer |  |  |
+| July 2027 - April 2028 | General Equipment Maintenance Volunteer |  |  |
