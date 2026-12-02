@@ -1,5 +1,9 @@
 # Field Day 2027 Volunteer Signups — Draft
 
+| As of | Total Volunteer Slots | Confirmed Slots | Confirmed Percent | Tentative Slots | Tentative Percent |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-01 | 270 | 5 | 1.9% | 24 | 8.9% |
+
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
 | Thru July 2027 | Field Day Director |  |  |
