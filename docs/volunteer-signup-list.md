@@ -2,19 +2,19 @@
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
-| TBD | Field Day Director |  |  |
-| TBD | Assistant Director | Tom Sayles | KE4HET |
-| TBD | Safety Officer 1 | Ross Van Deen | W7ROV |
-| TBD | Safety Officer 2 |  |  |
-| TBD | Equipment Chair |  |  |
-| Saturday June 26, 1:00–3:00 PM | Equipment Chair Helper | Tom Sayles? | KE4HET? |
-| TBD | Points Chair |  |  |
-| TBD | CW Beach Coordinator | Hal? | N7NW? |
-| TBD | GOTA Coordinator | George? | AE7G? |
-| TBD | 15m Voice Station Lead | Phil? | K7PIA? |
-| TBD | 20m Voice Station Lead | Robert? | KD7WNV? |
-| TBD | 40m Voice Station Lead | Dean? | N7XS? |
-| TBD | Digital Station Lead | Bruce? | KK7MEH? |
+| Thru July 2027 | Field Day Director |  |  |
+| Thru July 2027 | Assistant Director | Tom Sayles | KE4HET |
+| Thru July 2027 | Safety Officer 1 | Ross Van Deen | W7ROV |
+| Thru July 2027 | Safety Officer 2 |  |  |
+| Thru July 2027 | Equipment Chair |  |  |
+| Thru July 2027 | Equipment Chair Helper | Tom Sayles? | KE4HET? |
+| Thru July 2027 | Points Chair |  |  |
+| Thru July 2027 | CW Beach Coordinator | Hal? | N7NW? |
+| Thru July 2027 | GOTA Coordinator | George? | AE7G? |
+| Thru July 2027 | 15m Voice Station Lead | Phil? | K7PIA? |
+| Thru July 2027 | 20m Voice Station Lead | Robert? | KD7WNV? |
+| Thru July 2027 | 40m Voice Station Lead | Dean? | N7XS? |
+| Thru July 2027 | Digital Station Lead | Bruce? | KK7MEH? |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel Coordinator | Scott | KC7SAG |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
 | May–June 2027 | Potluck Coordinator | Scott | KC7SAG |
