@@ -2,7 +2,7 @@
 
 **Source:** [MKARC Field Day 2027 Volunteer Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSdNkSygRRDbv0HmI0SfuBtOZ7w1RTAnQGbve2HpOGIMs1-4OA/viewform)
 
-**Planning draft:** [Expanded signup jobs and shifts](volunteer-signup-shifts-draft.md) (proposed; not yet reflected in the form).
+**Planning draft:** [Expanded signup jobs and shifts](volunteer-signup-list.md) (proposed; not yet reflected in the form).
 
 ---
 
