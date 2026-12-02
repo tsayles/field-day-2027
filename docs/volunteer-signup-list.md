@@ -3,11 +3,11 @@
 | Metric | Value |
 | --- | --- |
 | As of | 2026-12-01 |
-| Total Volunteer Slots | 270 |
+| Total Volunteer Slots | 275 |
 | Confirmed Slots | 6 |
 | Confirmed Percent | 2.2% |
 | Tentative Slots | 23 |
-| Tentative Percent | 8.5% |
+| Tentative Percent | 8.4% |
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
@@ -93,16 +93,13 @@
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Setup Lead |  |  |
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Setup Helper 1 |  |  |
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Setup Helper 2 |  |  |
-| Friday June 25, 2:00–6:00 PM | HQ Setup Lead |  |  |
-| Friday June 25, 2:00–6:00 PM | HQ Setup Helper 1 |  |  |
-| Friday June 25, 2:00–6:00 PM | HQ Setup Helper 2 |  |  |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |  |  |
 | By Thursday June 24, time TBD | Equipment Trailer Driver — Outbound | Tom Sayles? | KE4HET? |
 | By Thursday June 24, time TBD | Tower Trailer Driver — Outbound | Ross Van Deen? | W7ROV? |
 | By Thursday June 24, time TBD | Alternate Trailer Driver — Outbound |  |  |
-| Sunday June 27, after teardown (time TBD) | Equipment Trailer Driver — Return | Tom Sayles? | KE4HET? |
-| Sunday June 27, after teardown (time TBD) | Tower Trailer Driver — Return | Ross Van Deen? | W7ROV? |
-| Sunday June 27, after teardown (time TBD) | Alternate Trailer Driver — Return |  |  |
+| Sunday June 27, after teardown and trailer loading (time TBD) | Equipment Trailer Driver — Return | Tom Sayles? | KE4HET? |
+| Sunday June 27, after teardown and trailer loading (time TBD) | Tower Trailer Driver — Return | Ross Van Deen? | W7ROV? |
+| Sunday June 27, after teardown and trailer loading (time TBD) | Alternate Trailer Driver — Return |  |  |
 | Saturday June 26, 9:00 AM | 15m Voice Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | 20m Voice Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | 40m Voice Station Verifier |  |  |
@@ -235,46 +232,54 @@
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Ambassador | Tom Sayles? | KE4HET? |
 | Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |  |  |
 | Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |  |  |
-| Friday June 25, morning (time TBD) | HQ Attendant |  |  |
-| Friday June 25, afternoon (time TBD) | HQ Attendant |  |  |
-| Saturday June 26, morning (time TBD) | HQ Attendant |  |  |
-| Saturday June 26, afternoon (time TBD) | HQ Attendant |  |  |
-| Saturday June 26, overnight (time TBD) | HQ Attendant |  |  |
-| Sunday June 27, early morning (time TBD) | HQ Attendant |  |  |
-| Sunday June 27, morning (time TBD) | HQ Attendant |  |  |
-| Sunday June 27, afternoon (time TBD) | HQ Attendant |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Climber |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Ground Handler |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 1 |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 2 |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 3 |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | 15m Voice Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | 20m Voice Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | 40m Voice Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Digital Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | CW Beach Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | GOTA Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Visitor Tent Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | HQ Teardown Helper |  |  |
-| Sunday June 27, 11:00 AM–3:00 PM | Shared Site Teardown Helper | Scott? | KC7SAG? |
-| Sunday June 27, 11:00 AM–3:00 PM | Equipment Packing Helper | Tom Sayles? | KE4HET? |
-| Sunday June 27, 11:00 AM–3:00 PM | Trailer Loading Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Tower Teardown Climber |  |  |
-| Sunday June 27, 3:00–7:00 PM | Tower Teardown Ground Handler |  |  |
-| Sunday June 27, 3:00–7:00 PM | Tower Teardown Hoist Crew 1 |  |  |
-| Sunday June 27, 3:00–7:00 PM | Tower Teardown Hoist Crew 2 |  |  |
-| Sunday June 27, 3:00–7:00 PM | Tower Teardown Hoist Crew 3 |  |  |
-| Sunday June 27, 3:00–7:00 PM | 15m Voice Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | 20m Voice Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | 40m Voice Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Digital Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | CW Beach Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | GOTA Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Visitor Tent Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | HQ Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Shared Site Teardown Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Equipment Packing Helper |  |  |
-| Sunday June 27, 3:00–7:00 PM | Trailer Loading Helper |  |  |
+| Friday June 25, 10:00 AM–2:00 PM | HQ Attendant |  |  |
+| Friday June 25, 2:00–6:00 PM | HQ Attendant |  |  |
+| Saturday June 26, 9:00 AM–1:00 PM | HQ Attendant |  |  |
+| Saturday June 26, 1:00–5:00 PM | HQ Attendant |  |  |
+| Saturday June 26, 5:00–9:00 PM | HQ Attendant |  |  |
+| Saturday June 26–Sunday June 27, 9:00 PM–1:00 AM | HQ Attendant |  |  |
+| Sunday June 27, 1:00–5:00 AM | HQ Attendant |  |  |
+| Sunday June 27, 5:00–9:00 AM | HQ Attendant |  |  |
+| Sunday June 27, 9:00 AM–1:00 PM | HQ Attendant |  |  |
+| Sunday June 27, 1:00–5:00 PM | HQ Attendant |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Tower Teardown Climber |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Tower Teardown Ground Handler |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Tower Teardown Hoist Crew 1 |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Tower Teardown Hoist Crew 2 |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Tower Teardown Hoist Crew 3 |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | 15m Voice Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | 20m Voice Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | 40m Voice Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Digital Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | CW Beach Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | GOTA Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Visitor Tent Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | HQ Teardown Helper |  |  |
+| Sunday June 27, 11:00 AM–2:00 PM | Shared Site Teardown Helper | Scott? | KC7SAG? |
+| Sunday June 27, 11:00 AM–2:00 PM | Equipment Packing Helper | Tom Sayles? | KE4HET? |
+| Sunday June 27, 11:00 AM–2:00 PM | Trailer Loading Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Tower Teardown Climber |  |  |
+| Sunday June 27, 2:00–5:00 PM | Tower Teardown Ground Handler |  |  |
+| Sunday June 27, 2:00–5:00 PM | Tower Teardown Hoist Crew 1 |  |  |
+| Sunday June 27, 2:00–5:00 PM | Tower Teardown Hoist Crew 2 |  |  |
+| Sunday June 27, 2:00–5:00 PM | Tower Teardown Hoist Crew 3 |  |  |
+| Sunday June 27, 2:00–5:00 PM | 15m Voice Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | 20m Voice Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | 40m Voice Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Digital Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | CW Beach Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | GOTA Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Visitor Tent Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | HQ Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Shared Site Teardown Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Equipment Packing Helper |  |  |
+| Sunday June 27, 2:00–5:00 PM | Trailer Loading Helper |  |  |
+| Sunday June 27, 4:00–7:00 PM | Site Cleanup Helper 1 |  |  |
+| Sunday June 27, 4:00–7:00 PM | Site Cleanup Helper 2 |  |  |
+| Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 1 |  |  |
+| Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 2 |  |  |
+| Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 3 |  |  |
+| Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 4 |  |  |
 | Off-season, time TBD | Rotator Maintenance Volunteer |  |  |
 | Off-season, time TBD | Antenna Maintenance Volunteer |  |  |
 | Off-season, time TBD | Tower Maintenance Volunteer |  |  |

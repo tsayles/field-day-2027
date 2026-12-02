@@ -33,11 +33,11 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 
 | Metric | Value |
 | --- | ---: |
-| Total Volunteer Slots | 270 |
+| Total Volunteer Slots | 275 |
 | Confirmed Slots | 6 |
 | Confirmed Percent | 2.2% |
 | Tentative Slots | 23 |
-| Tentative Percent | 8.5% |
+| Tentative Percent | 8.4% |
 
 ## Setup Teams
 
@@ -48,9 +48,9 @@ Counts cover proposed Friday setup shifts only. They exclude trailer drivers, le
 | Tower | 10 | 0 | 0.0% | 3 | 30.0% |
 | Antenna assembly | 8 | 0 | 0.0% | 0 | 0.0% |
 | Stations | 36 | 0 | 0.0% | 0 | 0.0% |
-| Visitor tent and HQ | 12 | 0 | 0.0% | 0 | 0.0% |
+| Visitor tent and HQ | 9 | 0 | 0.0% | 0 | 0.0% |
 | Shared site and logistics | 2 | 0 | 0.0% | 0 | 0.0% |
-| **Setup total** | **68** | **0** | **0.0%** | **3** | **4.4%** |
+| **Setup total** | **65** | **0** | **0.0%** | **3** | **4.6%** |
 
 ## Operating Stations
 
@@ -67,15 +67,15 @@ Operating rows count operator, logger, control-operator, coach, and listed digit
 
 ## Teardown Teams
 
-Counts cover proposed Sunday teardown shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside teardown. Team subtotals partition teardown without overlap.
+Counts cover proposed Sunday teardown, cleanup, and loading shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside teardown. Team subtotals partition teardown without overlap.
 
 | Team | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Tower | 10 | 0 | 0.0% | 0 | 0.0% |
 | Stations | 12 | 0 | 0.0% | 0 | 0.0% |
 | Visitor tent and HQ | 4 | 0 | 0.0% | 0 | 0.0% |
-| Shared site and logistics | 6 | 0 | 0.0% | 2 | 33.3% |
-| **Teardown total** | **32** | **0** | **0.0%** | **2** | **6.3%** |
+| Shared site and logistics | 12 | 0 | 0.0% | 2 | 16.7% |
+| **Teardown total** | **38** | **0** | **0.0%** | **2** | **5.3%** |
 
 ## Source and Follow-up
 
