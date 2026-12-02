@@ -9,6 +9,7 @@
 | Thru July 2027 | Equipment Chair |  |  |
 | Thru July 2027 | Equipment Chair Helper | Tom Sayles? | KE4HET? |
 | Thru July 2027 | Points Chair |  |  |
+| Thru July 2027 | Bonus Points Facilitator |  |  |
 | Thru July 2027 | CW Beach Coordinator | Hal? | N7NW? |
 | Thru July 2027 | GOTA Coordinator | George? | AE7G? |
 | Thru July 2027 | 15m Voice Station Lead | Phil? | K7PIA? |
@@ -209,7 +210,6 @@
 | Sunday June 27, early morning (time TBD) | HQ Attendant |  |  |
 | Sunday June 27, morning (time TBD) | HQ Attendant |  |  |
 | Sunday June 27, afternoon (time TBD) | HQ Attendant |  |  |
-| TBD | Bonus Points Helper |  |  |
 | TBD | CW Beach Operator |  |  |
 | TBD | CW Beach Assistant |  |  |
 | TBD | GOTA Operator |  |  |
