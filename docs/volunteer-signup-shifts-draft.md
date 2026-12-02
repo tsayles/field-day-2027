@@ -8,9 +8,11 @@ All times are Pacific daylight time. Setup and teardown shifts are four hours; o
 
 | Work | Proposed shift windows | Notes |
 | --- | --- | --- |
-| Setup, Friday June 25 | 10:00 AM–2:00 PM; 2:00–6:00 PM | The current signup form says setup starts at 10:00 AM. The second shift and finish time need confirmation. |
-| Operating, Saturday June 26 to Sunday June 27 | Two-hour shifts from 11:00 AM Saturday to 11:00 AM Sunday; see schedule below | CW and GOTA teams manage their own operating schedules. |
-| Teardown, Sunday June 27 | 11:00 AM–3:00 PM; 3:00–7:00 PM | Teardown may run as late as 6:00 PM. The second is a four-hour signup window with an expected early release if work ends by 6:00 PM; confirm with the lead. |
+| Setup, Friday June 25 | 10:00 AM–2:00 PM | First setup shift; the current signup form says setup starts at 10:00 AM. |
+| Setup, Friday June 25 | 2:00–6:00 PM | Second setup shift; timing needs confirmation. |
+| Operating, Saturday June 26 to Sunday June 27 | Two-hour shifts from 11:00 AM Saturday to 11:00 AM Sunday; see individual shifts below | CW and GOTA teams manage their own operating schedules. |
+| Teardown, Sunday June 27 | 11:00 AM–3:00 PM | First teardown shift. |
+| Teardown, Sunday June 27 | 3:00–7:00 PM | Second four-hour signup window; teardown may finish by 6:00 PM, so confirm early release with the lead. |
 | Radio Camp, visitor services, HQ, potluck, trailer and bonus points | Times and shift lengths TBD | Define coverage windows and staffing with each work-area lead. Visitor-tent coverage should span daylight hours from Friday setup through Sunday teardown. |
 
 **Setup rules:** The [ARRL 2026 Field Day rules, section 3](https://www.arrl.org/field-day-rules), state that Class A or B setup may not begin before 0000 UTC Friday and cumulative setup time may not exceed 24 hours. They also limit stations starting setup before 1800 UTC Saturday to 24 consecutive operating hours. These are 2026 rules; verify the 2027 rules, entry class, and how the club will track setup time before finalizing the schedule. Do not assume unrelated Radio Camp activities count as station setup without checking.
@@ -49,11 +51,20 @@ The setup and teardown crews are shared site resources; station-specific task bl
 
 Proposed two-hour windows for each active phone and digital station:
 
-| Day | Shift windows |
+| Day | Shift |
 | --- | --- |
-| Saturday June 26 | 11:00 AM–1:00 PM; 1:00–3:00 PM; 3:00–5:00 PM; 5:00–7:00 PM; 7:00–9:00 PM; 9:00–11:00 PM |
-| Saturday–Sunday | 11:00 PM–1:00 AM |
-| Sunday June 27 | 1:00–3:00 AM; 3:00–5:00 AM; 5:00–7:00 AM; 7:00–9:00 AM; 9:00–11:00 AM |
+| Saturday June 26 | 11:00 AM–1:00 PM |
+| Saturday June 26 | 1:00–3:00 PM |
+| Saturday June 26 | 3:00–5:00 PM |
+| Saturday June 26 | 5:00–7:00 PM |
+| Saturday June 26 | 7:00–9:00 PM |
+| Saturday June 26 | 9:00–11:00 PM |
+| Saturday June 26–Sunday June 27 | 11:00 PM–1:00 AM |
+| Sunday June 27 | 1:00–3:00 AM |
+| Sunday June 27 | 3:00–5:00 AM |
+| Sunday June 27 | 5:00–7:00 AM |
+| Sunday June 27 | 7:00–9:00 AM |
+| Sunday June 27 | 9:00–11:00 AM |
 
 ## Visitor Services, HQ and Other Jobs
 
