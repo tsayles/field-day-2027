@@ -9,11 +9,11 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | Leadership role | Status | Volunteer |
 | --- | --- | --- |
 | **Field Day Director** | **Open** | — |
-| Assistant Director | Signed up | Tom Sayles (KE4HET) |
-| Safety Officer 1 | Signed up | Ross Van Deen (W7ROV) |
+| Assistant Director | Confirmed | Tom Sayles (KE4HET) |
+| Safety Officer 1 | Confirmed | Ross Van Deen (W7ROV) |
 | Safety Officer 2 | Open | — |
 | Equipment Chair | Open | — |
-| Equipment Chair Helper | Signed up | Tom Sayles (KE4HET) |
+| Equipment Chair Helper | Confirmed | Tom Sayles (KE4HET) |
 | Points Chair | Open | — |
 | Bonus Points Facilitator | Open | — |
 | CW Beach Coordinator | Tentative | Hal? (N7NW?) |
@@ -22,8 +22,8 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |
 | 40m Voice Station Lead | Tentative | Dean? (N7XS?) |
 | Digital Station Lead | Tentative | Bruce? (KK7MEH?) |
-| Wagon Wheel Coordinator | Signed up | Scott (KC7SAG) |
-| Potluck Coordinator | Signed up | Scott (KC7SAG) |
+| Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |
+| Potluck Coordinator | Confirmed | Scott (KC7SAG) |
 
 The earlier roles list also identifies a Welcome Station Coordinator; this position is not yet a separate slot in the signup list.
 
@@ -39,6 +39,19 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 | Tentative Slots | 23 |
 | Tentative Percent | 8.5% |
 
+## Setup Teams
+
+Counts cover proposed Friday setup shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside setup. Team subtotals partition setup without overlap.
+
+| Team | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Tower | 10 | 0 | 0.0% | 3 | 30.0% |
+| Antenna assembly | 8 | 0 | 0.0% | 0 | 0.0% |
+| Stations | 36 | 0 | 0.0% | 0 | 0.0% |
+| Visitor tent and HQ | 12 | 0 | 0.0% | 0 | 0.0% |
+| Shared site and logistics | 2 | 0 | 0.0% | 0 | 0.0% |
+| **Setup total** | **68** | **0** | **0.0%** | **3** | **4.4%** |
+
 ## Operating Stations
 
 Operating rows count operator, logger, control-operator, coach, and listed digital helper slots, not station leadership, setup, or verification. CW Beach has two unscheduled placeholder slots; its team manages its own schedule, so its total is not a complete shift plan.
@@ -52,22 +65,16 @@ Operating rows count operator, logger, control-operator, coach, and listed digit
 | CW Beach | 2 | 0 | 0.0% | 0 | 0.0% |
 | GOTA | 24 | 0 | 0.0% | 2 | 8.3% |
 
-## Setup and Teardown Teams
+## Teardown Teams
 
-These counts cover the proposed Friday setup and Sunday teardown shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside setup or teardown. Team subtotals partition each phase without overlap.
+Counts cover proposed Sunday teardown shifts only. They exclude trailer drivers, leadership, and visitor-tent coverage outside teardown. Team subtotals partition teardown without overlap.
 
-| Phase / team | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
+| Team | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Setup — Tower | 10 | 0 | 0.0% | 3 | 30.0% |
-| Setup — Antenna assembly | 8 | 0 | 0.0% | 0 | 0.0% |
-| Setup — Stations | 36 | 0 | 0.0% | 0 | 0.0% |
-| Setup — Visitor tent and HQ | 12 | 0 | 0.0% | 0 | 0.0% |
-| Setup — Shared site and logistics | 2 | 0 | 0.0% | 0 | 0.0% |
-| **Setup total** | **68** | **0** | **0.0%** | **3** | **4.4%** |
-| Teardown — Tower | 10 | 0 | 0.0% | 0 | 0.0% |
-| Teardown — Stations | 12 | 0 | 0.0% | 0 | 0.0% |
-| Teardown — Visitor tent and HQ | 4 | 0 | 0.0% | 0 | 0.0% |
-| Teardown — Shared site and logistics | 6 | 0 | 0.0% | 2 | 33.3% |
+| Tower | 10 | 0 | 0.0% | 0 | 0.0% |
+| Stations | 12 | 0 | 0.0% | 0 | 0.0% |
+| Visitor tent and HQ | 4 | 0 | 0.0% | 0 | 0.0% |
+| Shared site and logistics | 6 | 0 | 0.0% | 2 | 33.3% |
 | **Teardown total** | **32** | **0** | **0.0%** | **2** | **6.3%** |
 
 ## Source and Follow-up
