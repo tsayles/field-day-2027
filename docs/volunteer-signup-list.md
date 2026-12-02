@@ -2,6 +2,22 @@
 
 | Shift | Signup |
 | --- | --- |
+| TBD | Field Day Director |
+| TBD | Assistant Director |
+| TBD | Safety Officer 1 |
+| TBD | Safety Officer 2 |
+| TBD | Equipment Chair |
+| TBD | Points Chair |
+| TBD | CW Beach Coordinator |
+| TBD | GOTA Coordinator |
+| TBD | 15m Voice Station Lead |
+| TBD | 20m Voice Station Lead |
+| TBD | 40m Voice Station Lead |
+| TBD | Digital Station Lead |
+| TBD | Wagon Wheel Coordinator |
+| TBD | Wagon Wheel / Radio Camp Helper |
+| TBD | Potluck Coordinator |
+| TBD | Potluck Helper |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Climber |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Ground Handler |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 1 |
@@ -70,6 +86,13 @@
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 1 |
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 2 |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |
+| TBD | Trailer Driver |
+| Saturday June 26, time TBD | 15m Voice Station Verifier |
+| Saturday June 26, time TBD | 20m Voice Station Verifier |
+| Saturday June 26, time TBD | 40m Voice Station Verifier |
+| Saturday June 26, time TBD | Digital Station Verifier |
+| Saturday June 26, time TBD | CW Beach Station Verifier |
+| Saturday June 26, time TBD | GOTA Station Verifier |
 | Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Operator |
 | Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Logger |
 | Saturday June 26, 11:00 AM–1:00 PM | 20m Voice Operator |
@@ -166,6 +189,15 @@
 | Sunday June 27, 9:00–11:00 AM | 40m Voice Logger |
 | Sunday June 27, 9:00–11:00 AM | Digital Primary Operator |
 | Sunday June 27, 9:00–11:00 AM | Digital Standby Operator |
+| Friday June 25, daylight after setup (time TBD) | Visitor Tent Ambassador |
+| Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |
+| Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |
+| TBD | HQ Attendant |
+| TBD | Bonus Points Helper |
+| TBD | CW Beach Operator |
+| TBD | CW Beach Assistant |
+| TBD | GOTA Operator |
+| TBD | GOTA Assistant |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Climber |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Ground Handler |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 1 |
@@ -198,29 +230,9 @@
 | Sunday June 27, 3:00–7:00 PM | Shared Site Teardown Helper |
 | Sunday June 27, 3:00–7:00 PM | Equipment Packing Helper |
 | Sunday June 27, 3:00–7:00 PM | Trailer Loading Helper |
-| TBD | Field Day Director |
-| TBD | Assistant Director |
-| TBD | Safety Officer 1 |
-| TBD | Safety Officer 2 |
-| TBD | Wagon Wheel Coordinator |
-| TBD | Wagon Wheel / Radio Camp Helper |
-| TBD | Potluck Coordinator |
-| TBD | Potluck Helper |
-| Friday June 25, daylight after setup (time TBD) | Visitor Tent Attendant |
-| Saturday June 26, daylight (time TBD) | Visitor Tent Attendant |
-| Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Attendant |
-| TBD | HQ Attendant |
-| TBD | Equipment Chair |
-| TBD | Trailer Driver |
-| TBD | Points Chair |
-| TBD | Bonus Points Helper |
-| TBD | CW Beach Coordinator |
-| TBD | CW Beach Operator |
-| TBD | CW Beach Assistant |
-| TBD | GOTA Coordinator |
-| TBD | GOTA Operator |
-| TBD | GOTA Assistant |
-| TBD | 15m Voice Station Lead |
-| TBD | 20m Voice Station Lead |
-| TBD | 40m Voice Station Lead |
-| TBD | Digital Station Lead |
+| Off-season, time TBD | Rotator Maintenance Volunteer |
+| Off-season, time TBD | Antenna Maintenance Volunteer |
+| Off-season, time TBD | Tower Maintenance Volunteer |
+| Off-season, time TBD | Tent Maintenance Volunteer |
+| Off-season, time TBD | Cable and Connector Maintenance Volunteer |
+| Off-season, time TBD | General Equipment Maintenance Volunteer |
