@@ -7,13 +7,14 @@
 | TBD | Safety Officer 1 | Ross Van Deen | W7ROV |
 | TBD | Safety Officer 2 |  |  |
 | TBD | Equipment Chair |  |  |
+| Saturday June 26, 1:00–3:00 PM | Equipment Chair Helper | Tom Sayles? | KE4HET? |
 | TBD | Points Chair |  |  |
 | TBD | CW Beach Coordinator | Hal? | N7NW? |
 | TBD | GOTA Coordinator | George? | AE7G? |
 | TBD | 15m Voice Station Lead | Phil? | K7PIA? |
 | TBD | 20m Voice Station Lead | Robert? | KD7WNV? |
 | TBD | 40m Voice Station Lead | Dean? | N7XS? |
-| TBD | Digital Station Lead | Bruce? / Tom Sayles? | KK7MEH? / KE4HET? |
+| TBD | Digital Station Lead | Bruce? | KK7MEH? |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel Coordinator | Scott | KC7SAG |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
 | May–June 2027 | Potluck Coordinator | Scott | KC7SAG |
@@ -106,7 +107,6 @@
 | Saturday June 26, 11:00 AM–1:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 11:00 AM–1:00 PM | Digital Station Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | 20m Voice Operator | David Okrent? | W7DAO? |
@@ -115,7 +115,6 @@
 | Saturday June 26, 1:00–3:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 1:00–3:00 PM | Equipment Chair Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 1:00–3:00 PM | GOTA Assistant | Ross Van Deen? | W7ROV? |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Logger |  |  |
@@ -125,6 +124,7 @@
 | Saturday June 26, 3:00–5:00 PM | 40m Voice Logger | David Okrent? | W7DAO? |
 | Saturday June 26, 3:00–5:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 3:00–5:00 PM | Digital Station Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 5:00–7:00 PM | 20m Voice Operator |  |  |
