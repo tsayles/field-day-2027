@@ -79,6 +79,7 @@ Counts cover proposed Sunday teardown, cleanup, and loading shifts only. They ex
 
 ## Source and Follow-up
 
-- [Detailed signup list and current snapshot](volunteer-signup-list.md) — proposed roles, shifts, and tentative assignments.
+- [Signup master list and current snapshot](volunteer-signup-master-list.md) — proposed roles, shifts, and tentative assignments.
+- [Signup list by team](volunteer-signup-by-team.md) — the same slots grouped by team.
 - [Current volunteer signup form](https://docs.google.com/forms/d/e/1FAIpQLSdNkSygRRDbv0HmI0SfuBtOZ7w1RTAnQGbve2HpOGIMs1-4OA/viewform) — the proposed shift list is not yet reflected in the form.
 - Update this snapshot when signup slots or assignments change; confirm tentative volunteers and schedules with the committee and Scott.

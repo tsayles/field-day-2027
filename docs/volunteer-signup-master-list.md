@@ -1,4 +1,6 @@
-# Field Day 2027 Volunteer Signups — Draft
+# Field Day 2027 Volunteer Signup Master List — Draft
+
+This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view; update that view when this list changes.
 
 | Metric | Value |
 | --- | --- |
