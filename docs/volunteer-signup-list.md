@@ -108,6 +108,8 @@
 | Saturday June 26, 11:00 AM–1:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 11:00 AM–1:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 11:00 AM–1:00 PM | GOTA Coach |  |  |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | 20m Voice Operator | David Okrent? | W7DAO? |
@@ -116,7 +118,8 @@
 | Saturday June 26, 1:00–3:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 1:00–3:00 PM | GOTA Assistant | Ross Van Deen? | W7ROV? |
+| Saturday June 26, 1:00–3:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 1:00–3:00 PM | GOTA Coach | Ross Van Deen? | W7ROV? |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 3:00–5:00 PM | 20m Voice Operator |  |  |
@@ -125,6 +128,8 @@
 | Saturday June 26, 3:00–5:00 PM | 40m Voice Logger | David Okrent? | W7DAO? |
 | Saturday June 26, 3:00–5:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 3:00–5:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 3:00–5:00 PM | GOTA Coach |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Station Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Logger |  |  |
@@ -134,7 +139,8 @@
 | Saturday June 26, 5:00–7:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 5:00–7:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 5:00–7:00 PM | GOTA Assistant | David Okrent? | W7DAO? |
+| Saturday June 26, 5:00–7:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 5:00–7:00 PM | GOTA Coach | David Okrent? | W7DAO? |
 | Saturday June 26, 7:00–9:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 7:00–9:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 7:00–9:00 PM | 20m Voice Operator |  |  |
@@ -143,6 +149,8 @@
 | Saturday June 26, 7:00–9:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 7:00–9:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 7:00–9:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 7:00–9:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 7:00–9:00 PM | GOTA Coach |  |  |
 | Saturday June 26, 9:00–11:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 9:00–11:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 9:00–11:00 PM | 20m Voice Operator |  |  |
@@ -151,6 +159,8 @@
 | Saturday June 26, 9:00–11:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 9:00–11:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 9:00–11:00 PM | Digital Standby Operator |  |  |
+| Saturday June 26, 9:00–11:00 PM | GOTA Control Operator |  |  |
+| Saturday June 26, 9:00–11:00 PM | GOTA Coach |  |  |
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | 15m Voice Operator |  |  |
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | 15m Voice Logger |  |  |
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | 20m Voice Operator |  |  |
@@ -159,6 +169,8 @@
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | 40m Voice Logger |  |  |
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | Digital Primary Operator |  |  |
 | Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | Digital Standby Operator |  |  |
+| Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | GOTA Control Operator |  |  |
+| Saturday June 26–Sunday June 27, 11:00 PM–1:00 AM | GOTA Coach |  |  |
 | Sunday June 27, 1:00–3:00 AM | 15m Voice Operator |  |  |
 | Sunday June 27, 1:00–3:00 AM | 15m Voice Logger |  |  |
 | Sunday June 27, 1:00–3:00 AM | 20m Voice Operator |  |  |
@@ -167,6 +179,8 @@
 | Sunday June 27, 1:00–3:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 1:00–3:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 1:00–3:00 AM | Digital Standby Operator |  |  |
+| Sunday June 27, 1:00–3:00 AM | GOTA Control Operator |  |  |
+| Sunday June 27, 1:00–3:00 AM | GOTA Coach |  |  |
 | Sunday June 27, 3:00–5:00 AM | 15m Voice Operator |  |  |
 | Sunday June 27, 3:00–5:00 AM | 15m Voice Logger |  |  |
 | Sunday June 27, 3:00–5:00 AM | 20m Voice Operator |  |  |
@@ -175,6 +189,8 @@
 | Sunday June 27, 3:00–5:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 3:00–5:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 3:00–5:00 AM | Digital Standby Operator |  |  |
+| Sunday June 27, 3:00–5:00 AM | GOTA Control Operator |  |  |
+| Sunday June 27, 3:00–5:00 AM | GOTA Coach |  |  |
 | Sunday June 27, 5:00–7:00 AM | 15m Voice Operator |  |  |
 | Sunday June 27, 5:00–7:00 AM | 15m Voice Logger |  |  |
 | Sunday June 27, 5:00–7:00 AM | 20m Voice Operator |  |  |
@@ -183,6 +199,8 @@
 | Sunday June 27, 5:00–7:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 5:00–7:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 5:00–7:00 AM | Digital Standby Operator |  |  |
+| Sunday June 27, 5:00–7:00 AM | GOTA Control Operator |  |  |
+| Sunday June 27, 5:00–7:00 AM | GOTA Coach |  |  |
 | Sunday June 27, 7:00–9:00 AM | 15m Voice Operator |  |  |
 | Sunday June 27, 7:00–9:00 AM | 15m Voice Logger |  |  |
 | Sunday June 27, 7:00–9:00 AM | 20m Voice Operator |  |  |
@@ -191,6 +209,8 @@
 | Sunday June 27, 7:00–9:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 7:00–9:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 7:00–9:00 AM | Digital Standby Operator |  |  |
+| Sunday June 27, 7:00–9:00 AM | GOTA Control Operator |  |  |
+| Sunday June 27, 7:00–9:00 AM | GOTA Coach |  |  |
 | Sunday June 27, 9:00–11:00 AM | 15m Voice Operator |  |  |
 | Sunday June 27, 9:00–11:00 AM | 15m Voice Logger |  |  |
 | Sunday June 27, 9:00–11:00 AM | 20m Voice Operator |  |  |
@@ -199,6 +219,8 @@
 | Sunday June 27, 9:00–11:00 AM | 40m Voice Logger |  |  |
 | Sunday June 27, 9:00–11:00 AM | Digital Primary Operator |  |  |
 | Sunday June 27, 9:00–11:00 AM | Digital Standby Operator |  |  |
+| Sunday June 27, 9:00–11:00 AM | GOTA Control Operator |  |  |
+| Sunday June 27, 9:00–11:00 AM | GOTA Coach |  |  |
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Ambassador | Tom Sayles? | KE4HET? |
 | Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |  |  |
 | Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |  |  |
@@ -212,8 +234,6 @@
 | Sunday June 27, afternoon (time TBD) | HQ Attendant |  |  |
 | TBD | CW Beach Operator |  |  |
 | TBD | CW Beach Assistant |  |  |
-| TBD | GOTA Operator |  |  |
-| TBD | GOTA Assistant |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Climber |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Ground Handler |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 1 |  |  |
