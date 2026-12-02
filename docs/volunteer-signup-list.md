@@ -14,10 +14,10 @@
 | TBD | 20m Voice Station Lead | Robert? | KD7WNV? |
 | TBD | 40m Voice Station Lead | Dean? | N7XS? |
 | TBD | Digital Station Lead | Bruce? / Tom Sayles? | KK7MEH? / KE4HET? |
-| TBD | Wagon Wheel Coordinator | Scott | KC7SAG |
-| TBD | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
-| Friday June 25, evening (time TBD) | Potluck Coordinator | Scott | KC7SAG |
-| Friday June 25, evening (time TBD) | Potluck Helper | David Okrent? | W7DAO? |
+| Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel Coordinator | Scott | KC7SAG |
+| Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
+| May–June 2027 | Potluck Coordinator | Scott | KC7SAG |
+| Friday June 25, 4:00–7:00 PM | Potluck Helper | David Okrent? | W7DAO? |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Climber |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Ground Handler |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Tower Hoist Crew 1 | Scott? | KC7SAG? |
@@ -201,7 +201,14 @@
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Ambassador | Tom Sayles? | KE4HET? |
 | Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |  |  |
 | Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |  |  |
-| TBD | HQ Attendant |  |  |
+| Friday June 25, morning (time TBD) | HQ Attendant |  |  |
+| Friday June 25, afternoon (time TBD) | HQ Attendant |  |  |
+| Saturday June 26, morning (time TBD) | HQ Attendant |  |  |
+| Saturday June 26, afternoon (time TBD) | HQ Attendant |  |  |
+| Saturday June 26, overnight (time TBD) | HQ Attendant |  |  |
+| Sunday June 27, early morning (time TBD) | HQ Attendant |  |  |
+| Sunday June 27, morning (time TBD) | HQ Attendant |  |  |
+| Sunday June 27, afternoon (time TBD) | HQ Attendant |  |  |
 | TBD | Bonus Points Helper |  |  |
 | TBD | CW Beach Operator |  |  |
 | TBD | CW Beach Assistant |  |  |
