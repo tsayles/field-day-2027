@@ -17,12 +17,15 @@ All times are Pacific daylight time. Setup and teardown shifts are four hours; o
 
 ## Setup Jobs — Friday
 
-Offer each applicable job for the proposed 10:00 AM–2:00 PM and 2:00–6:00 PM shifts. Leads should confirm whether each task is needed in both windows and how many teams are required.
+Antenna assembly for each voice and digital station is in the first proposed shift, 10:00 AM–2:00 PM. For other applicable jobs, offer the proposed 10:00 AM–2:00 PM and 2:00–6:00 PM shifts; leads should confirm coverage and team counts.
 
 | Job / work area | Planning target per active team | Notes |
 | --- | --- | --- |
 | Tower crew | One climber, one ground handler, and at least three hoist crew | The climber directs the crew. Hoist crew need the ability to lift and pull heavy loads; the lead and safety officer must confirm qualifications, equipment, and safe staffing. |
-| Antenna assembly | Staffing TBD | Coordinate assembly and handoff with the tower and station leads. |
+| Antenna assembly — 15m voice | Two people | Friday first setup shift, 10:00 AM–2:00 PM; coordinate with tower and station leads. |
+| Antenna assembly — 20m voice | Two people | Friday first setup shift, 10:00 AM–2:00 PM; coordinate with tower and station leads. |
+| Antenna assembly — 40m voice | Two people | Friday first setup shift, 10:00 AM–2:00 PM; coordinate with tower and station leads. |
+| Antenna assembly — digital | Two people | Friday first setup shift, 10:00 AM–2:00 PM; coordinate with tower and station leads. |
 | 15m phone station setup | Two or three helpers plus the station lead | Assign separate teams by work area rather than one undifferentiated general setup crew. |
 | 20m phone station setup | Two or three helpers plus the station lead | Confirm tasks and whether a shared crew moves between stations. |
 | 40m phone station setup | Two or three helpers plus the station lead | Confirm tasks and whether a shared crew moves between stations. |
@@ -79,7 +82,7 @@ Offer the applicable jobs for the proposed 11:00 AM–3:00 PM and 3:00–7:00 PM
 
 - Confirm whether the visitor tent and volunteer tent are the same, and specify daylight hours and coverage shifts for each service area.
 - Confirm setup and teardown windows, including how to handle the potentially shorter final teardown period.
-- Confirm antenna-assembly, shared-site, and teardown staffing; the number of tower and station teams; and who leads each work area.
+- Confirm antenna-assembly needs for CW and GOTA, shared-site and teardown staffing, the number of tower and station teams, and who leads each work area.
 - Define role qualifications, license or supervision requirements, physical requirements, and equipment with the appropriate leads.
 - Decide how volunteers indicate availability, preferences, and multiple roles without double-booking; agree with Scott on how the form and spreadsheet will represent shifts.
 - Verify the 2027 ARRL rules and the club setup-time accounting before publishing the schedule.
