@@ -29,15 +29,15 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 
 ## Signup Overview
 
-**As of 2026-12-01.** Counts represent signup slots, not unique people. A named slot without `?` is counted as confirmed; a name or callsign with `?` is tentative. Signup does not by itself establish an official appointment.
+**As of 2026-12-02.** Counts represent signup slots, not unique people. A named slot without `?` is counted as confirmed; a name or callsign with `?` is tentative. Signup does not by itself establish an official appointment.
 
 | Metric | Value |
 | --- | ---: |
-| Total Volunteer Slots | 275 |
+| Total Volunteer Slots | 279 |
 | Confirmed Slots | 7 |
 | Confirmed Percent | 2.5% |
 | Tentative Slots | 22 |
-| Tentative Percent | 8.0% |
+| Tentative Percent | 7.9% |
 
 ## Setup Teams
 

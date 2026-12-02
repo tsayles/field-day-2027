@@ -1,6 +1,6 @@
 # Field Day 2027 Volunteer Signups by Team — Draft
 
-Grouped from the [signup master list](volunteer-signup-master-list.md) as of 2026-12-01. Each slot appears once. A `?` after a name or callsign indicates a tentative assignment; an empty volunteer field is open.
+Grouped from the [signup master list](volunteer-signup-master-list.md) as of 2026-12-02. Each slot appears once. A `?` after a name or callsign indicates a tentative assignment; an empty volunteer field is open.
 
 This is a derivative snapshot; update it whenever the master list changes. Proposed shifts and tentative assignments still need confirmation.
 
@@ -315,8 +315,11 @@ This is a derivative snapshot; update it whenever the master list changes. Propo
 
 ## Site and Logistics
 
+The Generator Attendant coordinates generator fuel and monitors the generator intermittently Friday through Sunday; the role can overlap other assignments.
+
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
+| Friday June 25–Sunday June 27 (intermittent) | Generator Attendant |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Shared Site Setup Helper |  |  |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |  |  |
 | Sunday June 27, 11:00 AM–2:00 PM | Shared Site Teardown Helper | Scott? | KC7SAG? |
@@ -331,6 +334,16 @@ This is a derivative snapshot; update it whenever the master list changes. Propo
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 2 |  |  |
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 3 |  |  |
 | Sunday June 27, 4:00–7:00 PM | Trailer Loading Helper 4 |  |  |
+
+## Photography
+
+The Radio Camp slot is an availability window, not continuous coverage.
+
+| Shift | Job Name | Volunteer Name | Volunteer Callsign |
+| --- | --- | --- | --- |
+| Monday June 21–Thursday June 24 (Radio Camp availability) | Photographer |  |  |
+| Saturday June 26, 9:00 AM–3:00 PM | Photographer |  |  |
+| Sunday June 27, 11:00 AM–5:00 PM | Photographer |  |  |
 
 ## Trailer Drivers
 

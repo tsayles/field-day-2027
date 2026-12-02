@@ -2,14 +2,16 @@
 
 This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view; update that view when this list changes.
 
+The Generator Attendant coordinates generator fuel and monitors the generator intermittently Friday through Sunday; the role can overlap other assignments.
+
 | Metric | Value |
 | --- | --- |
-| As of | 2026-12-01 |
-| Total Volunteer Slots | 275 |
+| As of | 2026-12-02 |
+| Total Volunteer Slots | 279 |
 | Confirmed Slots | 7 |
 | Confirmed Percent | 2.5% |
 | Tentative Slots | 22 |
-| Tentative Percent | 8.0% |
+| Tentative Percent | 7.9% |
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
@@ -231,6 +233,10 @@ This master list is the source of truth. See the [team-by-team list](volunteer-s
 | Sunday June 27, 9:00–11:00 AM | Digital Standby Operator |  |  |
 | Sunday June 27, 9:00–11:00 AM | GOTA Control Operator |  |  |
 | Sunday June 27, 9:00–11:00 AM | GOTA Coach |  |  |
+| Friday June 25–Sunday June 27 (intermittent) | Generator Attendant |  |  |
+| Monday June 21–Thursday June 24 (Radio Camp availability) | Photographer |  |  |
+| Saturday June 26, 9:00 AM–3:00 PM | Photographer |  |  |
+| Sunday June 27, 11:00 AM–5:00 PM | Photographer |  |  |
 | Friday June 25, 2:00–6:00 PM | Visitor Tent Ambassador | Tom Sayles? | KE4HET? |
 | Saturday June 26, daylight (time TBD) | Visitor Tent Ambassador |  |  |
 | Sunday June 27, daylight before teardown (time TBD) | Visitor Tent Ambassador |  |  |
