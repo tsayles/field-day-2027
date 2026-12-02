@@ -100,6 +100,8 @@
 | Saturday June 26, 9:00 AM | Digital Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | CW Beach Station Verifier |  |  |
 | Saturday June 26, 9:00 AM | GOTA Station Verifier |  |  |
+| TBD | CW Beach Operator |  |  |
+| TBD | CW Beach Assistant |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Operator | David Okrent? | W7DAO? |
 | Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | 20m Voice Operator |  |  |
@@ -232,8 +234,6 @@
 | Sunday June 27, early morning (time TBD) | HQ Attendant |  |  |
 | Sunday June 27, morning (time TBD) | HQ Attendant |  |  |
 | Sunday June 27, afternoon (time TBD) | HQ Attendant |  |  |
-| TBD | CW Beach Operator |  |  |
-| TBD | CW Beach Assistant |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Climber |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Ground Handler |  |  |
 | Sunday June 27, 11:00 AM–3:00 PM | Tower Teardown Hoist Crew 1 |  |  |
