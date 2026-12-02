@@ -86,15 +86,16 @@
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 1 |  |  |
 | Friday June 25, 2:00–6:00 PM | HQ Setup Helper 2 |  |  |
 | Friday June 25, 2:00–6:00 PM | Shared Site Setup Helper |  |  |
-| Thursday June 24–Sunday June 27, time TBD | Trailer Driver | Tom Sayles? | KE4HET? |
-| Thursday June 24–Sunday June 27, time TBD | Trailer Driver Alternate | Ross Van Deen? | W7ROV? |
-| Saturday June 26, time TBD | 15m Voice Station Verifier |  |  |
-| Saturday June 26, time TBD | 20m Voice Station Verifier |  |  |
-| Saturday June 26, time TBD | 40m Voice Station Verifier |  |  |
-| Saturday June 26, time TBD | Digital Station Verifier |  |  |
-| Saturday June 26, time TBD | CW Beach Station Verifier |  |  |
-| Saturday June 26, time TBD | GOTA Station Verifier |  |  |
-| Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Operator |  |  |
+| Thursday June 24–Sunday June 27, time TBD | Equipment Trailer Driver | Tom Sayles? | KE4HET? |
+| Thursday June 24–Sunday June 27, time TBD | Tower Trailer Driver | Ross Van Deen? | W7ROV? |
+| Thursday June 24–Sunday June 27, time TBD | Alternate Trailer Driver |  |  |
+| Saturday June 26, 9:00 AM | 15m Voice Station Verifier |  |  |
+| Saturday June 26, 9:00 AM | 20m Voice Station Verifier |  |  |
+| Saturday June 26, 9:00 AM | 40m Voice Station Verifier |  |  |
+| Saturday June 26, 9:00 AM | Digital Station Verifier |  |  |
+| Saturday June 26, 9:00 AM | CW Beach Station Verifier |  |  |
+| Saturday June 26, 9:00 AM | GOTA Station Verifier |  |  |
+| Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Operator | David Okrent? | W7DAO? |
 | Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | 20m Voice Operator |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | 20m Voice Logger |  |  |
@@ -102,17 +103,15 @@
 | Saturday June 26, 11:00 AM–1:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 11:00 AM–1:00 PM | 15m Voice Station Participant | David Okrent? | W7DAO? |
 | Saturday June 26, 11:00 AM–1:00 PM | Digital Station Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | 15m Voice Logger |  |  |
-| Saturday June 26, 1:00–3:00 PM | 20m Voice Operator |  |  |
+| Saturday June 26, 1:00–3:00 PM | 20m Voice Operator | David Okrent? | W7DAO? |
 | Saturday June 26, 1:00–3:00 PM | 20m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | 40m Voice Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | 40m Voice Logger |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 1:00–3:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 1:00–3:00 PM | 20m Voice Station Participant | David Okrent? | W7DAO? |
 | Saturday June 26, 1:00–3:00 PM | Equipment Chair Helper | Tom Sayles? | KE4HET? |
 | Saturday June 26, 1:00–3:00 PM | GOTA Assistant | Ross Van Deen? | W7ROV? |
 | Saturday June 26, 3:00–5:00 PM | 15m Voice Operator |  |  |
@@ -120,10 +119,9 @@
 | Saturday June 26, 3:00–5:00 PM | 20m Voice Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | 20m Voice Logger |  |  |
 | Saturday June 26, 3:00–5:00 PM | 40m Voice Operator |  |  |
-| Saturday June 26, 3:00–5:00 PM | 40m Voice Logger |  |  |
+| Saturday June 26, 3:00–5:00 PM | 40m Voice Logger | David Okrent? | W7DAO? |
 | Saturday June 26, 3:00–5:00 PM | Digital Primary Operator |  |  |
 | Saturday June 26, 3:00–5:00 PM | Digital Standby Operator |  |  |
-| Saturday June 26, 3:00–5:00 PM | 40m Voice Station Participant | David Okrent? | W7DAO? |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Operator |  |  |
 | Saturday June 26, 5:00–7:00 PM | 15m Voice Logger |  |  |
 | Saturday June 26, 5:00–7:00 PM | 20m Voice Operator |  |  |
