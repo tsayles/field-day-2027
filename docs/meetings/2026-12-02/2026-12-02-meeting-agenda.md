@@ -19,7 +19,14 @@
 
 ## Attendees
 
-- To be confirmed
+- Tom Sayles (KE4HET)
+- Toku (AD7JA)
+- Hal (N7NW)
+- Robert (KD7WNV)
+- Ross (W7ROV)
+- Scott (KC7SAG)
+- Phil (K7PIA)
+- Dean (N7XS)
 
 ## Apologies / Regrets
 
