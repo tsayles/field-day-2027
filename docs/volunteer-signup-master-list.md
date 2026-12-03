@@ -1,6 +1,6 @@
 # Field Day 2027 Volunteer Signup Master List — Draft
 
-This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view; update that view when this list changes.
+This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view and the [volunteer leaderboard](volunteer-leaderboard.md) for signup hours by person. Update both views when this list changes.
 
 Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants the role.
 
