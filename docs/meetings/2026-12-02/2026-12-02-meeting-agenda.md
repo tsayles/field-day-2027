@@ -6,7 +6,6 @@
 - **Time:** 8:00 PM PT (60 minutes)
 - **Location / Link:** [Zoom](https://us06web.zoom.us/j/89637241057?pwd=xU87LKT7eCb2ZSBzAkMlfWbLLwwA4L.1)
 - **Facilitator:** Tom Sayles, KE4HET
-- **Note-taker:** To be confirmed
 
 ---
 
