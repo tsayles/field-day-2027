@@ -10,7 +10,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 
 ## Upcoming Meeting
 
-- [December 2, 2026 Committee Meeting Agenda](2026-12-02/2026-12-02-meeting-agenda.md)
+- **December 16, 2026 at 8:00 PM Pacific** — next committee planning call.
 
 ## Past Meetings & Debriefs
 
@@ -18,6 +18,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 - **[October 17, 2026 Membership Meeting Notes](2026-10-17/2026-10-17-membership-meeting-fd-leadership-notes.md)** — Mike & Key leadership discussion on Field Day 2027 organizational structure, roles, and recruitment strategy
 - **[November 4, 2026 Committee Meeting Notes](2026-11-04/2026-11-04-meeting-notes.md)** — Sprint 1 kickoff notes covering volunteer staffing, leadership recruitment, safety roles, and near-term action items
 - **[November 18, 2026 Committee Meeting Summary](2026-11-18/2026-11-18-meeting-notes.md)** — Volunteer signup demonstration plans, Wagon Wheel coordination, QR signage, and equipment proposals for board review
+- **[December 2, 2026 Committee Meeting Minutes](2026-12-02/2026-12-02-meeting-notes.md)** — Draft for review: rotator program approval, signup feedback, station and visitor-tent leadership, bonus-point preparation, and separate human/agent action lists. [Agenda](2026-12-02/2026-12-02-meeting-agenda.md).
 
 ## Membership Meeting Presentations
 
