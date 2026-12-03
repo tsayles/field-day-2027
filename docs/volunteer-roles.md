@@ -21,7 +21,7 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | 15m Voice Station Lead | Tentative | Phil? (K7PIA?) |
 | 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |
 | 40m Voice Station Lead | Confirmed | Dean Holtan (N7XS) |
-| Digital Station Lead | Tentative | Bruce? (KK7MEH?) |
+| Digital Station Lead | Confirmed | Bruce Dahl (KK7MEH), willing to defer if someone else wants the role |
 | Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |
 | Potluck Coordinator | Confirmed | Scott (KC7SAG) |
 
@@ -34,10 +34,10 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 | Metric | Value |
 | --- | ---: |
 | Total Volunteer Slots | 279 |
-| Confirmed Slots | 7 |
-| Confirmed Percent | 2.5% |
-| Tentative Slots | 22 |
-| Tentative Percent | 7.9% |
+| Confirmed Slots | 8 |
+| Confirmed Percent | 2.9% |
+| Tentative Slots | 21 |
+| Tentative Percent | 7.5% |
 
 ## Setup Teams
 

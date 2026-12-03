@@ -181,9 +181,11 @@ This is a derivative snapshot; update it whenever the master list changes. Propo
 
 ## Digital
 
+Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants the role.
+
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
-| Thru July 2027 | Digital Station Lead | Bruce? | KK7MEH? |
+| Thru July 2027 | Digital Station Lead | Bruce Dahl | KK7MEH |
 | Friday June 25, 10:00 AM–2:00 PM | Digital Antenna Assembler 1 |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Digital Antenna Assembler 2 |  |  |
 | Friday June 25, 10:00 AM–2:00 PM | Digital Setup Lead |  |  |

@@ -2,16 +2,18 @@
 
 This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view; update that view when this list changes.
 
+Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants the role.
+
 The Generator Attendant coordinates generator fuel and monitors the generator intermittently Friday through Sunday; the role can overlap other assignments.
 
 | Metric | Value |
 | --- | --- |
 | As of | 2026-12-02 |
 | Total Volunteer Slots | 279 |
-| Confirmed Slots | 7 |
-| Confirmed Percent | 2.5% |
-| Tentative Slots | 22 |
-| Tentative Percent | 7.9% |
+| Confirmed Slots | 8 |
+| Confirmed Percent | 2.9% |
+| Tentative Slots | 21 |
+| Tentative Percent | 7.5% |
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign |
 | --- | --- | --- | --- |
@@ -28,7 +30,7 @@ The Generator Attendant coordinates generator fuel and monitors the generator in
 | Thru July 2027 | 15m Voice Station Lead | Phil? | K7PIA? |
 | Thru July 2027 | 20m Voice Station Lead | Robert? | KD7WNV? |
 | Thru July 2027 | 40m Voice Station Lead | Dean Holtan | N7XS |
-| Thru July 2027 | Digital Station Lead | Bruce? | KK7MEH? |
+| Thru July 2027 | Digital Station Lead | Bruce Dahl | KK7MEH |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel Coordinator | Scott | KC7SAG |
 | Monday June 21 afternoon–Monday June 28 morning (availability) | Wagon Wheel / Radio Camp Helper | Ross Van Deen | W7ROV |
 | May–June 2027 | Potluck Coordinator | Scott | KC7SAG |
