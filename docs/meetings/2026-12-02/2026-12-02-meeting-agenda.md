@@ -36,7 +36,8 @@ Review commitments and progress since the November 18 meeting, including outcome
 **Focus questions:**
 - What is the current status of volunteer signup and the full list of jobs by shift ([#50](https://github.com/tsayles/field-day-2027/issues/50))?
 - What recruitment interest or follow-up came from the membership meeting?
-- What did the December 1 board meeting decide or request about the rotator rehabilitation plan ([#6](https://github.com/tsayles/field-day-2027/issues/6)) and water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))?
+- Report that the board approved the rotator rehabilitation program as presented ([#6](https://github.com/tsayles/field-day-2027/issues/6)).
+- What did the December 1 board meeting decide or request about the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))?
 - Which November 18 action items remain open, and are any blocked?
 
 ### 2. Backlog Grooming (20 min)
@@ -48,7 +49,7 @@ Review active Sprint 1 work, confirm priorities, and identify missing owners or 
 - Leadership structure and band-captain responsibilities ([#27](https://github.com/tsayles/field-day-2027/issues/27)); Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43))
 - Low-manpower fallback operating plan ([#44](https://github.com/tsayles/field-day-2027/issues/44))
 - Visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)) and trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23))
-- Equipment proposal follow-up for the board, without treating discussion as purchase or modification approval ([#6](https://github.com/tsayles/field-day-2027/issues/6), [#14](https://github.com/tsayles/field-day-2027/issues/14))
+- Follow-up on the approved rotator rehabilitation program ([#6](https://github.com/tsayles/field-day-2027/issues/6)) and the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14)), without treating discussion of the latter as approval
 
 ### 3. Sprint Planning (15 min)
 
