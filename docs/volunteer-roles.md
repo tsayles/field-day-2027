@@ -4,26 +4,26 @@
 
 **Field Day 2027 Director: OPEN.** The director coordinates and supports the team; the role does not mean doing every job alone.
 
-The roster also has open safety, equipment, points, and bonus-points leadership positions. Prior-year names marked `?` are candidates for follow-up, not confirmed 2027 commitments.
+The roster also has open safety, equipment, points, and bonus-points leadership positions. Prior-year names marked `?` are candidates for follow-up, not confirmed 2027 commitments. **Completed** mirrors the master list and shows `Yes` once a role has been fulfilled.
 
-| Leadership role | Status | Volunteer |
-| --- | --- | --- |
-| **Field Day Director** | **Open** | — |
-| Assistant Director | Confirmed | Tom Sayles (KE4HET) |
-| Safety Officer 1 | Confirmed | Ross Van Deen (W7ROV) |
-| Safety Officer 2 | Open | — |
-| Equipment Chair | Open | — |
-| Equipment Chair Helper | Confirmed | Tom Sayles (KE4HET) |
-| Points Chair | Open | — |
-| Bonus Points Facilitator | Open | — |
-| CW Beach Coordinator | Tentative | Hal? (N7NW?) |
-| GOTA Coordinator | Tentative | George? (AE7G?) |
-| 15m Voice Station Lead | Tentative | Phil? (K7PIA?) |
-| 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |
-| 40m Voice Station Lead | Confirmed | Dean Holtan (N7XS) |
-| Digital Station Lead | Confirmed | Bruce Dahl (KK7MEH), willing to defer if someone else wants the role |
-| Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |
-| Potluck Coordinator | Confirmed | Scott (KC7SAG) |
+| Leadership role | Status | Volunteer | Completed |
+| --- | --- | --- | --- |
+| **Field Day Director** | **Open** | — |  |
+| Assistant Director | Confirmed | Tom Sayles (KE4HET) |  |
+| Safety Officer 1 | Confirmed | Ross Van Deen (W7ROV) |  |
+| Safety Officer 2 | Open | — |  |
+| Equipment Chair | Open | — |  |
+| Equipment Chair Helper | Confirmed | Tom Sayles (KE4HET) |  |
+| Points Chair | Open | — |  |
+| Bonus Points Facilitator | Open | — |  |
+| CW Beach Coordinator | Tentative | Hal? (N7NW?) |  |
+| GOTA Coordinator | Tentative | George? (AE7G?) |  |
+| 15m Voice Station Lead | Tentative | Phil? (K7PIA?) |  |
+| 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |  |
+| 40m Voice Station Lead | Confirmed | Dean Holtan (N7XS) |  |
+| Digital Station Lead | Confirmed | Bruce Dahl (KK7MEH), willing to defer if someone else wants the role |  |
+| Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |  |
+| Potluck Coordinator | Confirmed | Scott (KC7SAG) |  |
 
 The earlier roles list also identifies a Welcome Station Coordinator; this position is not yet a separate slot in the signup list.
 
