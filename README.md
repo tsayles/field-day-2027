@@ -103,7 +103,7 @@ committee meeting dates, and leadership roles.
 | Satellite | Steven (KD7IQL) | 🟡 TBD |
 | Non-Member Volunteer Coordinator | — | 🔴 OPEN |
 
-See [October 17 membership meeting notes](docs/meetings/2026-10-17-membership-meeting-fd-leadership-notes.md)
+See [October 17 membership meeting notes](docs/meetings/2026-10-17/2026-10-17-membership-meeting-fd-leadership-notes.md)
 for leadership discussion and role descriptions.
 
 ---
