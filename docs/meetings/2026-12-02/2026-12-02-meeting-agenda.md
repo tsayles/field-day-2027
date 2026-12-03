@@ -34,22 +34,21 @@
 Review commitments and progress since the November 18 meeting, including outcomes from the November 21 membership meeting.
 
 **Focus questions:**
-- What is the current status of volunteer signup and the full list of jobs by shift ([#50](https://github.com/tsayles/field-day-2027/issues/50))?
-- What recruitment interest or follow-up came from the membership meeting?
-- Report that the board approved the rotator rehabilitation program as presented ([#6](https://github.com/tsayles/field-day-2027/issues/6)).
-- What did the December 1 board meeting decide or request about the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))?
+- What is the current status of volunteer signup and jobs by shift ([#50](https://github.com/tsayles/field-day-2027/issues/50)) and online setup jobs ([#22](https://github.com/tsayles/field-day-2027/issues/22))?
+- What recruitment interest or follow-up came from the membership meeting? Review leadership structure and band-captain responsibilities ([#27](https://github.com/tsayles/field-day-2027/issues/27)).
+- Report that the board approved the rotator rehabilitation program as presented and review follow-up ([#6](https://github.com/tsayles/field-day-2027/issues/6)).
+- What did the December 1 board meeting decide or request about the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))? Discussion alone does not constitute approval.
+- Review progress on visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)).
 - Which November 18 action items remain open, and are any blocked?
 
 ### 2. Backlog Grooming (20 min)
 
-Review active Sprint 1 work, confirm priorities, and identify missing owners or dependencies.
+Review backlog items, confirm priorities, and identify missing owners or dependencies.
 
 **Items to review:**
-- Volunteer jobs by shift and signup updates ([#50](https://github.com/tsayles/field-day-2027/issues/50)); online setup jobs ([#22](https://github.com/tsayles/field-day-2027/issues/22))
-- Leadership structure and band-captain responsibilities ([#27](https://github.com/tsayles/field-day-2027/issues/27)); Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43))
+- Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43))
 - Low-manpower fallback operating plan ([#44](https://github.com/tsayles/field-day-2027/issues/44))
-- Visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)) and trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23))
-- Follow-up on the approved rotator rehabilitation program ([#6](https://github.com/tsayles/field-day-2027/issues/6)) and the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14)), without treating discussion of the latter as approval
+- Trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23))
 
 ### 3. Sprint Planning (15 min)
 
