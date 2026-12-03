@@ -26,11 +26,10 @@
 - Ross (W7ROV)
 - Scott (KC7SAG)
 - Phil (K7PIA)
-- Dean (N7XS)
 
 ## Apologies / Regrets
 
-- To be confirmed
+- Dean (N7XS)
 
 ---
 
