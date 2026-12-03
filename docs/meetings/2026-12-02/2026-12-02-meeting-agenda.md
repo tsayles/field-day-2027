@@ -61,7 +61,7 @@ Set the next commitments through the December 16 meeting.
 **Decisions needed:**
 - What roles or shifts still need descriptions, owners, or recruitment follow-up?
 - Who owns the next steps and target dates for the highest-priority open issues?
-- What board or committee review is still needed for equipment proposals?
+- Are there any other urgent equipment issues that need to be developed for board approval in January or February?
 - Which Sprint 1 outcomes should be completed or ready for review by December 16?
 
 ### 4. Open Discussion (10 min)
