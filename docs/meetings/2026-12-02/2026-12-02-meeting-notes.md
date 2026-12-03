@@ -180,7 +180,7 @@ Phil suggested a mesh demonstration as a possible educational activity, subject 
 
 | ID | Owner | Action | Status / timing | Discussion | Tracking |
 | --- | --- | --- | --- | --- | --- |
-| H1 | Tom | Investigate the conflicting Zoom links/meeting IDs and establish the correct joining information | **Complete.** Confirmed meeting ID for both first- and third-Wednesday calls: **896 3724 1057**. | 00:59-03:00 | [Confirmed joining details](2026-12-02-thank-you-email-draft.md) |
+| H1 | Tom | Investigate the conflicting Zoom links/meeting IDs and establish the correct joining information | **Complete.** Confirmed meeting ID for both first- and third-Wednesday calls: **896 3724 1057**. | 00:59-03:00 | [Confirmed joining details (sent email)](2026-12-02-thank-you-email-as-sent.eml) |
 | H2 | Tom | Keep Dean supplied with summaries and relay his questions to the committee | Ongoing follow-up | 03:28-04:20 | December 2 summary: [#67](https://github.com/tsayles/field-day-2027/issues/67) |
 | H3 | Tom | Email David (W3TOJ) about Digital Station Lead, explaining Bruce's willingness to defer | **Complete.** | 04:30-05:53 | Staffing list: [#50](https://github.com/tsayles/field-day-2027/issues/50) |
 | H4 | Phil and Robert, with the rest of the committee invited | Review the team signup list for missing jobs, inappropriate shifts, and roles to combine or split; send corrections or PR comments | Requested | 11:40-16:19; 31:09-32:50 | [#50](https://github.com/tsayles/field-day-2027/issues/50); [signup list PR](https://github.com/tsayles/field-day-2027/pull/61) |
