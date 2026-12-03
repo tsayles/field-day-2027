@@ -178,35 +178,35 @@ Phil suggested a mesh demonstration as a possible educational activity, subject 
 
 ### Human Actions
 
-| ID | Owner | Action | Status / timing | Discussion |
-| --- | --- | --- | --- | --- |
-| H1 | Tom | Investigate the conflicting Zoom links/meeting IDs and establish the correct joining information | Agreed | 00:59-03:00 |
-| H2 | Tom | Keep Dean supplied with summaries and relay his questions to the committee | Ongoing follow-up | 03:28-04:20 |
-| H3 | Tom | Email David (W3TOJ) about Digital Station Lead, explaining Bruce's willingness to defer | Agreed | 04:30-05:53 |
-| H4 | Phil and Robert, with the rest of the committee invited | Review the team signup list for missing jobs, inappropriate shifts, and roles to combine or split; send corrections or PR comments | Requested | 11:40-16:19; 31:09-32:50 |
-| H5 | Hal | Contact Mike and the regular CW Beach group; report availability and identify a lead/contact | Initial email sent during the call; Hal will report back | 23:05-23:41; 44:46-44:59 |
-| H6 | Tom | Finish the rotator rehabilitation design details and circulate further documentation, including controller pigtails, strain relief, connector mounting, and labels | Target stated: next week or so | 19:48-20:05; 24:22-28:15; 32:53-35:38 |
-| H7 | Tom | Expand visitor-tent ambassador opportunities and seek coverage to support Toku during the event as well as setup | Agreed | 37:35-39:29 |
-| H8 | Ross and Phil; Tom coordinating the draft | Review the agent-written Relay article; Ross also offered editing | Volunteered; target: January or February issue | 40:10-42:38 |
-| H9 | Tom and committee | Review the eventual 2027 bonus-point inventory and decide which opportunities to pursue and who will cover them | Planned after rules publication; coordinator still needed | 50:25-51:11; 01:01:56-01:03:22 |
-| H10 | Phil | Provide updates to the 15-meter station page, directly in GitHub or through Tom | Offered | 01:05:19-01:05:41 |
-| H11 | Tom | Consider a December status-report preview and displaying the signup list at the January membership meeting | Proposed | 16:35-17:49 |
-| H12 | Tom; participants reviewing | Circulate the minutes and action items; collect corrections and additions | Agreed; after the meeting | 01:09:25-01:09:43 |
+| ID | Owner | Action | Status / timing | Discussion | Tracking |
+| --- | --- | --- | --- | --- | --- |
+| H1 | Tom | Investigate the conflicting Zoom links/meeting IDs and establish the correct joining information | **Complete.** Confirmed meeting ID for both first- and third-Wednesday calls: **896 3724 1057**. | 00:59-03:00 | [Confirmed joining details](2026-12-02-thank-you-email-draft.md) |
+| H2 | Tom | Keep Dean supplied with summaries and relay his questions to the committee | Ongoing follow-up | 03:28-04:20 | December 2 summary: [#67](https://github.com/tsayles/field-day-2027/issues/67) |
+| H3 | Tom | Email David (W3TOJ) about Digital Station Lead, explaining Bruce's willingness to defer | **Complete.** | 04:30-05:53 | Staffing list: [#50](https://github.com/tsayles/field-day-2027/issues/50) |
+| H4 | Phil and Robert, with the rest of the committee invited | Review the team signup list for missing jobs, inappropriate shifts, and roles to combine or split; send corrections or PR comments | Requested | 11:40-16:19; 31:09-32:50 | [#50](https://github.com/tsayles/field-day-2027/issues/50); [signup list PR](https://github.com/tsayles/field-day-2027/pull/61) |
+| H5 | Hal | Contact Mike and the regular CW Beach group; report availability and identify a lead/contact | Initial email sent during the call; Hal will report back | 23:05-23:41; 44:46-44:59 | Staffing list: [#50](https://github.com/tsayles/field-day-2027/issues/50) |
+| H6 | Tom | Finish the rotator rehabilitation design details and circulate further documentation, including controller pigtails, strain relief, connector mounting, and labels | Target stated: next week or so | 19:48-20:05; 24:22-28:15; 32:53-35:38 | [#6](https://github.com/tsayles/field-day-2027/issues/6) |
+| H7 | Tom | Expand visitor-tent ambassador opportunities and seek coverage to support Toku during the event as well as setup | Agreed | 37:35-39:29 | [#34](https://github.com/tsayles/field-day-2027/issues/34), [#50](https://github.com/tsayles/field-day-2027/issues/50) |
+| H8 | Ross and Phil; Tom coordinating the draft | Review the agent-written Relay article; Ross also offered editing | Volunteered; target: January or February issue | 40:10-42:38 | [#51](https://github.com/tsayles/field-day-2027/issues/51) |
+| H9 | Tom and committee | Review the eventual 2027 bonus-point inventory and decide which opportunities to pursue and who will cover them | Planned after rules publication; coordinator still needed | 50:25-51:11; 01:01:56-01:03:22 | [#70](https://github.com/tsayles/field-day-2027/issues/70) (rules inventory), [#58](https://github.com/tsayles/field-day-2027/issues/58) (coordination) |
+| H10 | Phil | Provide updates to the 15-meter station page, directly in GitHub or through Tom | Offered | 01:05:19-01:05:41 | [15-meter station notes](../../station-notes/15m/notes.md) |
+| H11 | Tom | Consider a December status-report preview and displaying the signup list at the January membership meeting | Proposed | 16:35-17:49 | Signup list: [#50](https://github.com/tsayles/field-day-2027/issues/50) |
+| H12 | Tom; participants reviewing | Circulate the minutes and action items; collect corrections and additions | Agreed; after the meeting | 01:09:25-01:09:43 | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
 
 ### Agent Actions
 
 Agent drafts go to the listed reviewers.
 
-| ID | Deliverable | Human review / coordination | Basis and timing |
-| --- | --- | --- | --- |
-| A1 | Prepare detailed minutes with separate human and agent action lists | Tom and meeting participants | Meeting commitment at 01:09:25-01:09:43 and subsequent request; this draft prepared, review pending |
-| A2 | Draft the team-organized jobs catalog, explaining duties, shifts, location, skills/physical requirements, and available supervision; flag unknown details | Tom and past/current team leaders | Planned at 15:12-16:19; possible holiday work. Existing [#66](https://github.com/tsayles/field-day-2027/issues/66) target: first draft by February club meeting |
-| A3 | Draft the Field Day Relay article and deliver it to Ross and Phil for review/editing before submission | Tom, Ross, and Phil | Agreed at 40:10-42:38; January or February issue, [#51](https://github.com/tsayles/field-day-2027/issues/51) |
-| A4 | Prepare proposed visitor-tent ambassador shift/detail updates and update the master list, team view, and statistics together | Tom and Toku | Proposed support for Tom's H7 action; [#34](https://github.com/tsayles/field-day-2027/issues/34) |
-| A5 | Reconcile existing bonus-point tracking and organize a parent issue/sub-issues for preparation, owners, and evidence requirements; ensure the work appears on the project board | Tom and committee; future points coordinator | Explicit agent follow-up at 01:02:15-01:03:22; start by checking [#58](https://github.com/tsayles/field-day-2027/issues/58) and related work to avoid duplicates |
-| A6 | Track ARRL bulletin capture, including a proposed Friday Radio Camp attempt, CW/digital backups, verified schedule/frequency information, evidence retention, and advance reminders in the event checklist | Tom, future points coordinator, and participating operators | Agreed at 56:16-57:45; use the 2027 bulletin schedule |
-| A7 | Check for existing publicity work, add appropriate tracking if needed, and prepare press-release/publicity drafts for human approval | Tom; publicity owner/reviewer to be designated | Proposed at 53:13-53:41 |
-| A8 | When official 2027 rules are available, extract the bonus opportunities and evidence requirements, and check proposed setup timing against the applicable rules | Tom and committee | Planned at 50:25-51:11 and 58:29-01:01:25; [#64](https://github.com/tsayles/field-day-2027/issues/64) tracks setup verification |
+| ID | Deliverable | Human review / coordination | Basis and timing | Tracking |
+| --- | --- | --- | --- | --- |
+| A1 | Prepare detailed minutes with separate human and agent action lists | Tom and meeting participants | Meeting commitment at 01:09:25-01:09:43 and subsequent request; this draft prepared, review pending | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
+| A2 | Draft the team-organized jobs catalog, explaining duties, shifts, location, skills/physical requirements, and available supervision; flag unknown details | Tom and past/current team leaders | Planned at 15:12-16:19; possible holiday work. Target: first draft by February club meeting | [#66](https://github.com/tsayles/field-day-2027/issues/66) |
+| A3 | Draft the Field Day Relay article and deliver it to Ross and Phil for review/editing before submission | Tom, Ross, and Phil | Agreed at 40:10-42:38; January or February issue | [#51](https://github.com/tsayles/field-day-2027/issues/51) |
+| A4 | Prepare proposed visitor-tent ambassador shift/detail updates and update the master list, team view, and statistics together | Tom and Toku | Proposed support for Tom's H7 action | [#34](https://github.com/tsayles/field-day-2027/issues/34) (coverage), [#50](https://github.com/tsayles/field-day-2027/issues/50) (signup list) |
+| A5 | Reconcile existing bonus-point tracking and organize a parent issue/sub-issues for preparation, owners, and evidence requirements; ensure the work appears on the project board | Tom and committee; future points coordinator | Explicit agent follow-up at 01:02:15-01:03:22; use the existing bonus reminder issue as the parent | [#58](https://github.com/tsayles/field-day-2027/issues/58) |
+| A6 | Track ARRL bulletin capture, including a proposed Friday Radio Camp attempt, CW/digital backups, verified schedule/frequency information, evidence retention, and advance reminders in the event checklist | Tom, future points coordinator, and participating operators | Agreed at 56:16-57:45; use the 2027 bulletin schedule | [#69](https://github.com/tsayles/field-day-2027/issues/69) |
+| A7 | Check for existing publicity work, add appropriate tracking if needed, and prepare press-release/publicity drafts for human approval | Tom; publicity owner/reviewer to be designated | Proposed at 53:13-53:41 | [#68](https://github.com/tsayles/field-day-2027/issues/68) |
+| A8 | When official 2027 rules are available, extract the bonus opportunities and evidence requirements, and check proposed setup timing against the applicable rules | Tom and committee | Planned at 50:25-51:11 and 58:29-01:01:25 | [#70](https://github.com/tsayles/field-day-2027/issues/70) (bonuses), [#64](https://github.com/tsayles/field-day-2027/issues/64) (setup) |
 
 Any bonus-point issue hierarchy should track preparation that can be completed before Field Day; execution-time tasks and reminders belong in event checklists.
 
