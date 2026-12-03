@@ -41,8 +41,8 @@ Dean (N7XS) sent his regrets.
 **Next call**
 
 - **Date/Time:** Wednesday, December 16, 2026 at 8:00 PM Pacific.
-- **Regular schedule:** First and third Wednesdays at 8:00 PM Pacific.
-- I'll check the conflicting Zoom links discussed tonight and confirm the joining details in the reminder.
+- **Confirmed Zoom meeting ID: 896 3724 1057.** Use this ID for both first- and third-Wednesday calls at 8:00 PM Pacific.
+- [Join the December 16 call on Zoom](https://us06web.zoom.us/j/89637241057)
 
 Please reply with corrections to the minutes, feedback on the signup list, or an offer to help. You can also comment directly on [PR #61](https://github.com/tsayles/field-day-2027/pull/61). You don't need to take a leadership role to join the planning calls.
 
