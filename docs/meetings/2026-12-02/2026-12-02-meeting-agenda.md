@@ -41,6 +41,7 @@ Review commitments and progress since the November 18 meeting, including outcome
 - Review progress on visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)).
 - Review the upcoming Relay item ([#51](https://github.com/tsayles/field-day-2027/issues/51)).
 - Which November 18 action items remain open, and are any blocked?
+- Which Sprint 1 outcomes should be completed or ready for review by December 16?
 
 ### 2. Backlog Grooming (20 min)
 
@@ -62,7 +63,6 @@ Set the next commitments through the December 16 meeting.
 - What roles or shifts still need descriptions, owners, or recruitment follow-up?
 - Who owns the next steps and target dates for the highest-priority open issues?
 - Are there any other urgent equipment issues that need to be developed for board approval in January or February?
-- Which Sprint 1 outcomes should be completed or ready for review by December 16?
 
 ### 4. Open Discussion (10 min)
 
