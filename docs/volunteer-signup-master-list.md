@@ -1,6 +1,6 @@
 # Field Day 2027 Volunteer Signup Master List — Draft
 
-This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view and the [volunteer leaderboard](volunteer-leaderboard.md) for signup hours and hours worked by person. Update both views when this list changes.
+This master list is the source of truth. See the [team-by-team list](volunteer-signup-by-team.md) for a grouped view and the [volunteer leaderboard](volunteer-leaderboard.md) for signup hours and hours worked by person, and the [signup burndown](volunteer-signup-burndown.md) for progress over time. Update these views when this list changes.
 
 Mark **Completed** `Yes` only after the assigned volunteer has finished the slot; leave it blank otherwise. Completed timed slots credit their hours to the volunteer's hours worked on the leaderboard.
 
