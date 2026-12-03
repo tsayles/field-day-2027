@@ -39,16 +39,20 @@ Review commitments and progress since the November 18 meeting, including outcome
 - Report that the board approved the rotator rehabilitation program as presented and review follow-up ([#6](https://github.com/tsayles/field-day-2027/issues/6)).
 - What did the December 1 board meeting decide or request about the water-anchor proposal ([#14](https://github.com/tsayles/field-day-2027/issues/14))? Discussion alone does not constitute approval.
 - Review progress on visitor-table QR signage ([#1](https://github.com/tsayles/field-day-2027/issues/1)).
+- Review the upcoming Relay item ([#51](https://github.com/tsayles/field-day-2027/issues/51)).
 - Which November 18 action items remain open, and are any blocked?
 
 ### 2. Backlog Grooming (20 min)
 
-Review backlog items, confirm priorities, and identify missing owners or dependencies.
+Prioritize high-priority or urgent open issues and issues added since the November 18 call. Clarify scope, priority, owners, and dependencies; defer lower-priority items if time runs short. Active and up-next items are covered in Sprint Review.
 
-**Items to review:**
-- Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43))
-- Low-manpower fallback operating plan ([#44](https://github.com/tsayles/field-day-2027/issues/44))
-- Trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23))
+**Priority items:**
+- High priority: rotator repair and maintenance ([#39](https://github.com/tsayles/field-day-2027/issues/39)).
+- New maintenance and rules follow-up: antenna rehabilitation ([#57](https://github.com/tsayles/field-day-2027/issues/57)), tower hardware ([#59](https://github.com/tsayles/field-day-2027/issues/59)), off-season maintenance list ([#62](https://github.com/tsayles/field-day-2027/issues/62)), and 2027 setup rules ([#64](https://github.com/tsayles/field-day-2027/issues/64)).
+- New planning and documentation: Field Day manual ([#65](https://github.com/tsayles/field-day-2027/issues/65)), team jobs catalog ([#66](https://github.com/tsayles/field-day-2027/issues/66)), Radio Camp flyer ([#63](https://github.com/tsayles/field-day-2027/issues/63)), and bonus-point reminders ([#58](https://github.com/tsayles/field-day-2027/issues/58)).
+- New equipment and workflow ideas: boom lift ([#52](https://github.com/tsayles/field-day-2027/issues/52)), task cards ([#53](https://github.com/tsayles/field-day-2027/issues/53)), and on-site Kanban board ([#54](https://github.com/tsayles/field-day-2027/issues/54)).
+
+**If time permits:** Field Day playbook and handoff package ([#43](https://github.com/tsayles/field-day-2027/issues/43)), low-manpower fallback plan ([#44](https://github.com/tsayles/field-day-2027/issues/44)), and trailer-arrival timing ([#23](https://github.com/tsayles/field-day-2027/issues/23)).
 
 ### 3. Sprint Planning (15 min)
 
