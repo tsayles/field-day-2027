@@ -100,7 +100,7 @@ committee meeting dates, and leadership roles.
 | CW Band Chair | Hal (N7NW) | 🟡 TBD |
 | Digital Station Lead | Bruce (KK7MEH), Tom (KE4HET) | 🟡 TBD |
 | GOTA Lead | George (AE7G) | 🟡 TBD |
-| Satellite | Steven (KD7IQL) | 🟡 TBD |
+| Satellite | Steven (KD7IQL) | 🟢 CONFIRMED (Steven, KD7IQL) |
 | Non-Member Volunteer Coordinator | — | 🔴 OPEN |
 
 See [October 17 membership meeting notes](docs/meetings/2026-10-17-membership-meeting-fd-leadership-notes.md)

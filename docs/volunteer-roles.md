@@ -22,6 +22,7 @@ The roster also has open safety, equipment, points, and bonus-points leadership 
 | 20m Voice Station Lead | Tentative | Robert? (KD7WNV?) |  |
 | 40m Voice Station Lead | Confirmed | Dean Holtan (N7XS) |  |
 | Digital Station Lead | Confirmed | Bruce Dahl (KK7MEH), willing to defer if someone else wants the role |  |
+| Satellite Station Lead | Confirmed | Steven (KD7IQL) |  |
 | Wagon Wheel Coordinator | Confirmed | Scott (KC7SAG) |  |
 | Potluck Coordinator | Confirmed | Scott (KC7SAG) |  |
 
@@ -29,13 +30,13 @@ The earlier roles list also identifies a Welcome Station Coordinator; this posit
 
 ## Signup Overview
 
-**As of 2026-12-02.** Counts represent signup slots, not unique people. A named slot without `?` is counted as confirmed; a name or callsign with `?` is tentative. Signup does not by itself establish an official appointment.
+**As of 2026-12-03.** Counts represent signup slots, not unique people. A named slot without `?` is counted as confirmed; a name or callsign with `?` is tentative. Signup does not by itself establish an official appointment.
 
 | Metric | Value |
 | --- | ---: |
-| Total Volunteer Slots | 279 |
-| Confirmed Slots | 8 |
-| Confirmed Percent | 2.9% |
+| Total Volunteer Slots | 280 |
+| Confirmed Slots | 9 |
+| Confirmed Percent | 3.2% |
 | Tentative Slots | 21 |
 | Tentative Percent | 7.5% |
 
@@ -54,7 +55,7 @@ Counts cover proposed Friday setup shifts only. They exclude trailer drivers, le
 
 ## Operating Stations
 
-Operating rows count operator, logger, control-operator, coach, and listed digital helper slots, not station leadership, setup, or verification. CW Beach has two unscheduled placeholder slots; its team manages its own schedule, so its total is not a complete shift plan.
+Operating rows count operator, logger, control-operator, coach, and listed digital helper slots, not station leadership, setup, or verification. CW Beach has two unscheduled placeholder slots; its team manages its own schedule, so its total is not a complete shift plan. Satellite has a confirmed lead but no separate operating slots scheduled.
 
 | Station | Slots | Confirmed | Confirmed % | Tentative | Tentative % |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -64,6 +65,7 @@ Operating rows count operator, logger, control-operator, coach, and listed digit
 | Digital | 25 | 0 | 0.0% | 1 | 4.0% |
 | CW Beach | 2 | 0 | 0.0% | 0 | 0.0% |
 | GOTA | 24 | 0 | 0.0% | 2 | 8.3% |
+| Satellite | 0 | 0 | — | 0 | — |
 
 ## Teardown Teams
 

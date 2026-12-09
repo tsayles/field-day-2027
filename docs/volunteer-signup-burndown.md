@@ -11,11 +11,11 @@ config:
 ---
 xychart-beta
     title "Volunteer Signup Slots"
-    x-axis "Snapshot date" ["2026-12-01", "2026-12-02"]
+    x-axis "Snapshot date" ["2026-12-01", "2026-12-02", "2026-12-03"]
     y-axis "Slots" 0 --> 300
-    line "Confirmed" [7, 8]
-    line "Confirmed + tentative" [29, 29]
-    line "Confirmed + tentative + unfilled (total)" [275, 279]
+    line "Confirmed" [7, 8, 9]
+    line "Confirmed + tentative" [29, 29, 30]
+    line "Confirmed + tentative + unfilled (total)" [275, 279, 280]
 ```
 
 **Legend:** green line = confirmed; gold line = confirmed + tentative (the band above green is tentative); blue line = total (the band above gold is unfilled).
@@ -26,6 +26,7 @@ xychart-beta
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2026-12-01 | 275 | 7 | 22 | 246 | 10.5% |
 | 2026-12-02 | 279 | 8 | 21 | 250 | 10.4% |
+| 2026-12-03 | 280 | 9 | 21 | 250 | 10.7% |
 
 ## Update Instructions
 

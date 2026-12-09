@@ -1,6 +1,6 @@
 # Field Day 2027 Volunteer Leaderboard
 
-**Snapshot through December 2, 2026.** All 11 volunteers with signup assignments or recorded planning-call attendance appear below, including all seven identified call attendees. Rank reflects signup points: confirmed hours weighted by slot type (setup 2×, teardown 3×, tower climber 5× hazard pay) plus tentative hours at 1×. Hours worked and worked points combine planning-call attendance and completed signup slots and are tracked separately. No slots are marked completed yet.
+**Snapshot through December 3, 2026.** All 12 volunteers with signup assignments or recorded planning-call attendance appear below, including all seven identified call attendees. Rank reflects signup points: confirmed hours weighted by slot type (setup 2×, teardown 3×, tower climber 5× hazard pay) plus tentative hours at 1×. Hours worked and worked points combine planning-call attendance and completed signup slots and are tracked separately. No slots are marked completed yet.
 
 **Attendance credited:** [November 4](https://github.com/tsayles/field-day-2027/blob/f598fb3f9210e9e46efe6e5efc1c823c6c2a0646/docs/meetings/2026-11-04/2026-11-04-meeting-notes.md#attendees) (5), [November 18](https://github.com/tsayles/field-day-2027/blob/f598fb3f9210e9e46efe6e5efc1c823c6c2a0646/docs/meetings/2026-11-18/2026-11-18-meeting-notes.md#attendees) (4), and [December 2](https://github.com/tsayles/field-day-2027/blob/f598fb3f9210e9e46efe6e5efc1c823c6c2a0646/docs/meetings/2026-12-02/2026-12-02-meeting-notes.md#attendees) (7). These counts reflect identified attendees, not necessarily everyone who joined.
 
@@ -16,6 +16,7 @@
 | 5 | Hal | N7NW | 0 | 0 | 0 | **0** | 1 | 0 | 1 | 1 | 1 |
 | 5 | Phil | K7PIA | 0 | 0 | 0 | **0** | 2 | 0 | 2 | 2 | 1 |
 | 5 | Robert | KD7WNV | 0 | 0 | 0 | **0** | 3 | 0 | 3 | 3 | 1 |
+| 5 | Steven | KD7IQL | 0 | 0 | 0 | **0** | 0 | 0 | 0 | 0 | 1 |
 | 5 | Toku | AD7JA | 0 | 0 | 0 | **0** | 1 | 0 | 1 | 1 | 0 |
 
 ## Leaderboard Rules and Update Instructions

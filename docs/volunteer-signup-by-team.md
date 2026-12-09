@@ -279,6 +279,14 @@ Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants
 | Sunday June 27, 11:00 AM–2:00 PM | GOTA Teardown Helper |  |  |  |
 | Sunday June 27, 2:00–5:00 PM | GOTA Teardown Helper |  |  |  |
 
+## Satellite
+
+No separate operating shifts are scheduled yet.
+
+| Shift | Job Name | Volunteer Name | Volunteer Callsign | Completed |
+| --- | --- | --- | --- | --- |
+| Thru July 2027 | Satellite Station Lead | Steven | KD7IQL |  |
+
 ## Visitor Tent
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign | Completed |
