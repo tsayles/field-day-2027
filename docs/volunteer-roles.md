@@ -53,6 +53,8 @@ Counts cover proposed Friday setup shifts only. They exclude trailer drivers, le
 | Shared site and logistics | 2 | 0 | 0.0% | 0 | 0.0% |
 | **Setup total** | **65** | **0** | **0.0%** | **3** | **4.6%** |
 
+Satellite setup is outside the Friday shifts. Steven (KD7IQL) expects to handle most of it himself, likely Saturday morning, June 26.
+
 ## Operating Stations
 
 Operating rows count operator, logger, control-operator, coach, and listed digital helper slots, not station leadership, setup, or verification. CW Beach has two unscheduled placeholder slots; its team manages its own schedule, so its total is not a complete shift plan. Satellite has a confirmed lead but no separate operating slots scheduled.

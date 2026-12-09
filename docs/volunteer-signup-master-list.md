@@ -6,6 +6,8 @@ Mark **Completed** `Yes` only after the assigned volunteer has finished the slot
 
 Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants the role.
 
+Steven (KD7IQL) expects to handle most of the Satellite setup himself, likely Saturday morning, June 26. No separate setup signup is planned.
+
 The Generator Attendant coordinates generator fuel and monitors the generator intermittently Friday through Sunday; the role can overlap other assignments.
 
 | Metric | Value |

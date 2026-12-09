@@ -281,7 +281,7 @@ Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants
 
 ## Satellite
 
-No separate operating shifts are scheduled yet.
+Steven (KD7IQL) expects to handle most of the setup himself, likely Saturday morning, June 26. No separate setup signup is planned, and no operating shifts are scheduled yet.
 
 | Shift | Job Name | Volunteer Name | Volunteer Callsign | Completed |
 | --- | --- | --- | --- | --- |
