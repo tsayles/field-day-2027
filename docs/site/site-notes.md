@@ -16,7 +16,7 @@ Public info booth located at Battery Gratten entrance.
 
 ## Permit / Reservation
 - Wagon Wheel group campsite: confirmed for Monday, June 21, to Monday, June 28, 2027.
-- Contact: info@mikeandkey.org
+- Point of contact: Scott (KC7SAG)
 - Deadline:
 - Cost: $10/night camping; $5/person potluck contribution requested
 
