@@ -22,14 +22,14 @@
 - Briefly explain Field Day as an opportunity to practice field radio operations, learn together, and introduce visitors to amateur radio.
 - Lead with participation and camaraderie rather than scores or technical specifications.
 
-### 2. Save the Dates
+### 2. Save the Dates: Camping, Radio Camp, and Field Day
 
-- Wagon Wheel group campsite: confirmed for Monday, June 21, through Monday, June 28, 2027.
-- Radio Camp: June 21–24, 2027.
-- Field Day operating period: June 26 at 11:00 AM through June 27 at 11:00 AM PDT.
-- Introduce the bluff operating area, CW Beach (Morse code), and Wagon Wheel camping/social hub.
+- **Camping reservation:** The club has reserved the Wagon Wheel group campsite at Fort Flagler from Monday, June 21, to Monday, June 28, 2027. Members can join for part of the week; the reservation does not require a weeklong stay.
+- **Radio Camp:** June 21–24, 2027. Invite early arrivals to set up, test equipment, and learn together.
+- **Field Day on the air:** Saturday, June 26, at 11:00 AM to Sunday, June 27, at 11:00 AM PDT.
+- Introduce Wagon Wheel as the camping and social hub, separate from the bluff operating area and CW Beach (Morse code).
 - Mention Friday setup and the potluck as ways to participate, subject to confirmation of the detailed schedule.
-- Distinguish the confirmed group-site reservation from individual camping arrangements, meals, and equipment plans.
+- Do not treat the club's group reservation as an individual campsite assignment or a confirmed arrival or departure time.
 
 ### 3. What You Can Try
 
