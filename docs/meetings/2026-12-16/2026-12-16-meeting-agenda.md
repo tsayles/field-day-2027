@@ -33,7 +33,8 @@
 ### 4. Permit / Reservation (5 min)
 
 - Review the June 21–28 Wagon Wheel reservation with Scott (KC7SAG). See the [Fort Flagler site notes](https://github.com/tsayles/field-day-2027/blob/copilot/draft-article-outline-for-relay/docs/site/site-notes.md).
-- Confirm how the $10/night camping contribution is assessed (per person, campsite, or camping unit), who collects it, and when and how campers should pay. Agree on how to communicate it separately from the requested $5/person potluck contribution.
+- Confirm how the $10/night camping contribution is assessed (per person, campsite, or camping unit), who collects it, and when and how campers should pay. Agree on how to communicate it separately from the requested $5/person potluck contribution. Suggested owner: Scott (KC7SAG) ([#73](https://github.com/tsayles/field-day-2027/issues/73)).
+- **Q:** Do we need to set the donation requests before the [Relay article](https://github.com/tsayles/field-day-2027/issues/51) is submitted?
 
 ### 5. Open discussion and blockers (5 min)
 
