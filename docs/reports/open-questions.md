@@ -12,7 +12,8 @@ permit/reservation process and deadline?
 
 M&K has a long-standing relationship with the park for use of Battery
 Grattan. 2026 marked 50 consecutive years operating from this site.
-Need to confirm availability and re-reserve for 2027.
+The [Wagon Wheel group campsite reservation](../site/site-notes.md#permit--reservation)
+is confirmed for Monday, June 21, to Monday, June 28, 2027.
 
 **S2** ✅ — What are the power options at the site — generator, shore power,
 or both? What was our actual power consumption in 2026?

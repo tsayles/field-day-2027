@@ -18,17 +18,18 @@
 
 ### 1. Opening: There Is a Place for You
 
-- Invite readers to help shape Mike & Key Amateur Radio Club's K7LED Field Day operation, planned for Fort Flagler State Park on Marrowstone Island; confirm the 2027 reservation before publication.
+- Invite readers to help shape Mike & Key Amateur Radio Club's K7LED Field Day operation at Fort Flagler State Park on Marrowstone Island.
 - Briefly explain Field Day as an opportunity to practice field radio operations, learn together, and introduce visitors to amateur radio.
 - Lead with participation and camaraderie rather than scores or technical specifications.
 
 ### 2. Save the Dates
 
+- Wagon Wheel group campsite: confirmed for Monday, June 21, through Monday, June 28, 2027.
 - Radio Camp: June 21–24, 2027.
 - Field Day operating period: June 26 at 11:00 AM through June 27 at 11:00 AM PDT.
 - Introduce the bluff operating area, CW Beach (Morse code), and Wagon Wheel camping/social hub.
 - Mention Friday setup and the potluck as ways to participate, subject to confirmation of the detailed schedule.
-- Avoid implying that camping reservations, meals, or equipment arrangements are finalized.
+- Distinguish the confirmed group-site reservation from individual camping arrangements, meals, and equipment plans.
 
 ### 3. What You Can Try
 
@@ -67,6 +68,6 @@
 - [December 2 committee minutes](../meetings/2026-12-02/2026-12-02-meeting-notes.md): Relay review agreement, current signup process, and rotator program status.
 - [Volunteer roles](../volunteer-roles.md): examples of planning, operating, and support work; not a current vacancy roster.
 - [Meeting schedule](../meetings/README.md): planning-call cadence.
-- [Open planning questions](../reports/open-questions.md#site--logistics): site availability and reservation confirmation still needed in this reference.
+- [Fort Flagler site notes](../site/site-notes.md#permit--reservation): confirmed group campsite and reservation dates.
 
 Use the latest committee updates when turning this outline into the article; the sources above are planning references, not a guarantee that every detail remains current at publication.
