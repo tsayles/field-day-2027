@@ -30,11 +30,16 @@
 - Confirm when Ross and Phil can review the [Relay article](https://github.com/tsayles/field-day-2027/issues/51) for the January or February issue.
 - Identify owners for bonus-point evidence and log submission ([#58](https://github.com/tsayles/field-day-2027/issues/58)). Keep [bonus requirements](https://github.com/tsayles/field-day-2027/issues/70) and [setup timing](https://github.com/tsayles/field-day-2027/issues/64) provisional until checked against the official 2027 rules.
 
-### 4. Open discussion and blockers (10 min)
+### 4. Permit / Reservation (5 min)
+
+- Review the June 21–28 Wagon Wheel reservation with Scott (KC7SAG). See the [Fort Flagler site notes](https://github.com/tsayles/field-day-2027/blob/copilot/draft-article-outline-for-relay/docs/site/site-notes.md).
+- Confirm how the $10/night camping contribution is assessed (per person, campsite, or camping unit), who collects it, and when and how campers should pay. Agree on how to communicate it separately from the requested $5/person potluck contribution.
+
+### 5. Open discussion and blockers (5 min)
 
 - Surface urgent equipment, logistics, or holiday availability blockers. Put items that don't need a decision tonight on the [project board](https://github.com/users/tsayles/projects/5).
 
-### 5. Decisions and commitments (5 min)
+### 6. Decisions and commitments (5 min)
 
 - Read back decisions, owners, and due dates. Record any unresolved blockers and who will follow up.
 - **Next meeting:** Wednesday, January 6, 2027, at 8:00 PM Pacific. Review the first Sprint 2 commitments.
