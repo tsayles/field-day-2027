@@ -8,16 +8,21 @@ run 1st and 3rd Wednesdays at 8 PM PT, November 2026 through July 2027.
 **Note on Sprints:** Sprints are intentionally 4–6 weeks long (not 2 weeks) to 
 accommodate part-time volunteer schedules. Most work items span multiple sprints.
 
+## Upcoming Meeting
+
+- **December 16, 2026 at 8:00 PM Pacific** — next committee planning call.
+
 ## Past Meetings & Debriefs
 
 - **[July 2026 Debrief](../debrief/aar-mk-2026-field-day-discussion.md)** — After-Action Review from Field Day 2026 at Fort Flagler; identifies 35+ improvement ideas and feedback items to guide 2027 planning
-- **[October 17, 2026 Membership Meeting Notes](2026-10-17-membership-meeting-fd-leadership-notes.md)** — Mike & Key leadership discussion on Field Day 2027 organizational structure, roles, and recruitment strategy
-- **[November 4, 2026 Committee Meeting Notes](2026-11-04-meeting-notes.md)** — Sprint 1 kickoff notes covering volunteer staffing, leadership recruitment, safety roles, and near-term action items
-- **[November 18, 2026 Committee Meeting Summary](2026-11-18-meeting-notes.md)** — Volunteer signup demonstration plans, Wagon Wheel coordination, QR signage, and equipment proposals for board review
+- **[October 17, 2026 Membership Meeting Notes](2026-10-17/2026-10-17-membership-meeting-fd-leadership-notes.md)** — Mike & Key leadership discussion on Field Day 2027 organizational structure, roles, and recruitment strategy
+- **[November 4, 2026 Committee Meeting Notes](2026-11-04/2026-11-04-meeting-notes.md)** — Sprint 1 kickoff notes covering volunteer staffing, leadership recruitment, safety roles, and near-term action items
+- **[November 18, 2026 Committee Meeting Summary](2026-11-18/2026-11-18-meeting-notes.md)** — Volunteer signup demonstration plans, Wagon Wheel coordination, QR signage, and equipment proposals for board review
+- **[December 2, 2026 Committee Meeting Minutes](2026-12-02/2026-12-02-meeting-notes.md)** — Draft for review: rotator program approval, signup feedback, station and visitor-tent leadership, bonus-point preparation, and separate human/agent action lists. [Agenda](2026-12-02/2026-12-02-meeting-agenda.md). Sent emails (Zoom passcodes and private sender details redacted): [November 30 reminder](2026-12-02/2026-11-30-meeting-reminder-as-sent.eml), [December 2 final reminder](2026-12-02/2026-12-02-final-reminder-as-sent.eml), [thank-you](2026-12-02/2026-12-02-thank-you-email-as-sent.eml).
 
 ## Membership Meeting Presentations
 
-- **November 21, 2026 Field Day update:** [Editable Impress deck with speaker notes (.odp)](presentations/2026-11-21-membership-field-day-update.odp?raw=true) | [PDF](presentations/2026-11-21-membership-field-day-update.pdf) - Six slides with speaker notes covering planning progress and volunteer recruitment, followed by three calls to action: Scott's signup demo, mailing-list subscription, and Zoom participation (with a full-series calendar import through July 2027). Each action slide has a logo-centered QR code with alternating placement and a distinct colored border. Uses the [M&K club template](../../templates/club-presentation/README.md).
+- **November 21, 2026 Field Day update:** [Editable Impress deck with speaker notes (.odp)](2026-11-21/presentations/2026-11-21-membership-field-day-update.odp?raw=true) | [PDF](2026-11-21/presentations/2026-11-21-membership-field-day-update.pdf) - Six slides with speaker notes covering planning progress and volunteer recruitment, followed by three calls to action: Scott's signup demo, mailing-list subscription, and Zoom participation (with a full-series calendar import through July 2027). Each action slide has a logo-centered QR code with alternating placement and a distinct colored border. Uses the [M&K club template](../../templates/club-presentation/README.md).
 
 ## Sprint Timeline
 
@@ -64,12 +69,18 @@ Each meeting follows a standard scrum format:
 
 ## Folder Structure
 
-Each meeting gets its own file:
+Each meeting has a date folder for its agenda, notes, related emails, and presentation assets. Emails sent before a meeting belong in that meeting folder. The index and recurring-series files remain at the meetings root:
 
 ```
 docs/meetings/
-  YYYY-MM-DD-meeting-agenda.md   # agenda for upcoming meeting (created by Sprint Lead)
-  YYYY-MM-DD-meeting-notes.md    # notes from completed meeting (created by Secretary)
+  YYYY-MM-DD/
+    YYYY-MM-DD-meeting-agenda.md
+    YYYY-MM-DD-meeting-notes.md
+    presentations/
+    assets/
+  README.md
+  fd-2027-zoom-recurring-meeting.md
+  fd-2027-planning-committee-1st-3rd-wed.ics
 ```
 
 Use `templates/meeting-agenda-template.md` and

@@ -132,5 +132,5 @@ Build reliable volunteer recruitment and assignment flow for Field Day 2027, whi
 
 - **Project Board:** https://github.com/users/tsayles/projects/5
 - **GitHub Issues:** https://github.com/tsayles/field-day-2027/issues
-- **Sprint Details:** [docs/meetings/README.md](README.md)
+- **Sprint Details:** [docs/meetings/README.md](../README.md)
 - **Meeting Agenda:** [2026-11-04-meeting-agenda.md](2026-11-04-meeting-agenda.md)
