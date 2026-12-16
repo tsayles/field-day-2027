@@ -10,7 +10,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 
 ## Upcoming Meeting
 
-- **December 16, 2026 at 8:00 PM Pacific** — next committee planning call.
+- **[December 16, 2026 at 8:00 PM Pacific](2026-12-16/2026-12-16-meeting-agenda.md)** — draft agenda for the next committee planning call.
 
 ## Past Meetings & Debriefs
 
