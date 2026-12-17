@@ -10,7 +10,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 
 ## Upcoming Meeting
 
-- **[December 16, 2026 at 8:00 PM Pacific](2026-12-16/2026-12-16-meeting-agenda.md)** — draft agenda for the next committee planning call.
+- **January 6, 2027 at 8:00 PM Pacific** — next committee planning call; Sprint 2 begins.
 
 ## Past Meetings & Debriefs
 
@@ -19,6 +19,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 - **[November 4, 2026 Committee Meeting Notes](2026-11-04/2026-11-04-meeting-notes.md)** — Sprint 1 kickoff notes covering volunteer staffing, leadership recruitment, safety roles, and near-term action items
 - **[November 18, 2026 Committee Meeting Summary](2026-11-18/2026-11-18-meeting-notes.md)** — Volunteer signup demonstration plans, Wagon Wheel coordination, QR signage, and equipment proposals for board review
 - **[December 2, 2026 Committee Meeting Minutes](2026-12-02/2026-12-02-meeting-notes.md)** — Reviewed; no corrections received. Covers rotator program approval, signup feedback, station and visitor-tent leadership, bonus-point preparation, and separate human/agent action lists. [Agenda](2026-12-02/2026-12-02-meeting-agenda.md). Sent emails (Zoom passcodes and private sender details redacted): [November 30 reminder](2026-12-02/2026-11-30-meeting-reminder-as-sent.eml), [December 2 final reminder](2026-12-02/2026-12-02-final-reminder-as-sent.eml), [thank-you](2026-12-02/2026-12-02-thank-you-email-as-sent.eml).
+- **[December 16, 2026 Committee Meeting Minutes](2026-12-16/2026-12-16-meeting-notes.md)** — Draft for review: short holiday call; most items deferred to January 6. Covers the December 19 membership-meeting slide, potluck coordinator, CW Beach follow-up, tower trailer weight, club-owned Rohn 25G sections, and recruitment incentives. [Agenda](2026-12-16/2026-12-16-meeting-agenda.md).
 
 ## Membership Meeting Presentations
 
