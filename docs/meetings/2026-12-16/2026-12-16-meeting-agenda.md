@@ -21,7 +21,7 @@
 
 ### 2. Volunteer signup and recruiting (20 min)
 
-- Review feedback from Phil, Robert, and the committee on missing jobs, tentative matches, and setup/teardown shifts. Decide what to combine or split and what needs to change before updating the live signup form ([#50](https://github.com/tsayles/field-day-2027/issues/50), [#22](https://github.com/tsayles/field-day-2027/issues/22)).
+- Review feedback from Phil, Robert, and the committee on missing jobs, tentative matches, and setup/teardown shifts. Decide what to combine or split and what needs to change before updating the live signup form ([#50](https://github.com/tsayles/field-day-2027/issues/50), [#20](https://github.com/tsayles/field-day-2027/issues/20)).
 - Name outreach leads for the Field Day Director and two Safety Officer roles, and decide which station or visitor-tent gaps need attention first ([#27](https://github.com/tsayles/field-day-2027/issues/27), [#34](https://github.com/tsayles/field-day-2027/issues/34)).
 
 ### 3. Sprint 2 planning (15 min)
