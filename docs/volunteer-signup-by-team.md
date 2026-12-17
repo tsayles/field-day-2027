@@ -1,6 +1,6 @@
 # Field Day 2027 Volunteer Signups by Team — Draft
 
-Grouped from the [signup master list](volunteer-signup-master-list.md) as of 2026-12-02. Each slot appears once. A `?` after a name or callsign indicates a tentative assignment; an empty volunteer field is open. **Completed** shows `Yes` once the slot has been worked.
+Grouped from the [signup master list](volunteer-signup-master-list.md) as of 2026-12-16. Each slot appears once. A `?` after a name or callsign indicates a tentative assignment; an empty volunteer field is open. **Completed** shows `Yes` once the slot has been worked.
 
 This is a derivative snapshot; update it whenever the master list changes. Proposed shifts and tentative assignments still need confirmation.
 
@@ -278,6 +278,12 @@ Bruce Dahl is willing to serve as Digital Station Lead unless someone else wants
 | Sunday June 27, 9:00–11:00 AM | GOTA Coach |  |  |  |
 | Sunday June 27, 11:00 AM–2:00 PM | GOTA Teardown Helper |  |  |  |
 | Sunday June 27, 2:00–5:00 PM | GOTA Teardown Helper |  |  |  |
+
+## Satellite
+
+| Shift | Job Name | Volunteer Name | Volunteer Callsign | Completed |
+| --- | --- | --- | --- | --- |
+| Thru July 2027 | Satellite Station Lead | Steven Cook | KD7IQL |  |
 
 ## Visitor Tent
 
