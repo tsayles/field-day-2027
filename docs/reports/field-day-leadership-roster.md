@@ -44,7 +44,7 @@ Working list for Zoom interviews with past and present leaders. It covers the cl
 | CW Beach | Hal Goodell (N7NW) | Tentative coordinator in signup; following up with the group to identify a volunteer contact. | [2027 signup roster][signup]; [December 2 notes][dec-notes] |
 | Digital | Bruce Dahl (KK7MEH); David (W3TOJ) | Bruce confirmed in signup and willing to defer. David was invited to consider returning; no acceptance documented. | [2027 signup roster][signup]; [December 2 notes][dec-notes] |
 | GOTA | George Thornton (AE7G) | Tentative in signup; prior-year lead listed for follow-up. | [2027 signup roster][signup] |
-| Satellite | Not documented | No 2027 confirmation found. | [Leadership table][repo-roster] |
+| Satellite | Steven Cook (KD7IQL) | Confirmed. Committed to Satellite for 2027 in a December 3 reply to the Field Day mailing list; listed as Satellite Station Lead in signup. | [2027 signup roster][signup]; December 3 Field Day list reply |
 
 ## Interview leads and gaps
 
@@ -53,7 +53,7 @@ Working list for Zoom interviews with past and present leaders. It covers the cl
 - Check the [Relay archive](https://mikeandkey.org/newsletter.php), board minutes, and old station signup sheets for missing years, especially before 2001 and between the documented years. The June 2003 report mentions the Pasquier family on 15m without naming a chair; the July 2001 report mentions a fill-in 2m chair whose name still needs verification. A missing year or name is not evidence that the role was vacant.
 - Use the [online volunteer signup issue](https://github.com/tsayles/field-day-2027/issues/20) for current recruiting. This roster is a research snapshot, not the live signup list.
 
-[signup]: https://github.com/tsayles/field-day-2027/blob/7d7c42bbaf7cc48d2ea2661347f490ea84ce4039/docs/volunteer-roles.md#leadership-needed
+[signup]: https://github.com/tsayles/field-day-2027/blob/6fca10066b0efd1a1eff6ca93f5d038244fb6a86/docs/volunteer-roles.md#leadership-needed
 [dec-notes]: ../meetings/2026-12-02/2026-12-02-meeting-notes.md#digital-and-cw-beach-leadership-0430-0553-2117-2341-4446-4459
 [debrief]: ../debrief/aar-mk-2026-field-day-discussion.md
 [repo-roster]: ../../README.md#fd-2027-leadership
