@@ -25,6 +25,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 
 - **November 21, 2026 Field Day update:** [Editable Impress deck with speaker notes (.odp)](2026-11-21/presentations/2026-11-21-membership-field-day-update.odp?raw=true) | [PDF](2026-11-21/presentations/2026-11-21-membership-field-day-update.pdf) - Six slides with speaker notes covering planning progress and volunteer recruitment, followed by three calls to action: Scott's signup demo, mailing-list subscription, and Zoom participation (with a full-series calendar import through July 2027). Each action slide has a logo-centered QR code with alternating placement and a distinct colored border. Uses the [M&K club template](../../templates/club-presentation/README.md).
 - **December 19, 2026 Field Day update:** [Editable Impress deck with speaker notes (.odp)](2026-12-19/presentations/2026-12-19-membership-field-day-update.odp?raw=true) | [PDF](2026-12-19/presentations/2026-12-19-membership-field-day-update.pdf) - Eight slides updating the November deck: December progress, a new volunteer slot count (280 slots: 9 confirmed, 21 tentative, 250 open as of December 16), a new signup burndown chart, the open Director role, and the same three calls to action with the next planning call on January 6, 2027. Prepared as action H1 from the [December 16 call](2026-12-16/2026-12-16-meeting-notes.md).
+- **Field Day 2027 patch design:** [AI-created patch/sticker/logo concept by Ross (W7ROV)](2026-12-19/assets/README.md).
 
 ## Sprint Timeline
 
