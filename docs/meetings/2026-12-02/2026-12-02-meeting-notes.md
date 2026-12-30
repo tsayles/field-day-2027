@@ -1,6 +1,6 @@
 # Field Day Committee Meeting Minutes
 
-**Status:** Draft for participant review and corrections.
+**Status:** Reviewed. Circulated to the Field Day list on December 2, 2026; no corrections were received.
 
 - **Sprint:** Sprint 1 (Issue Triage & Volunteer Recruitment)
 - **Meeting #:** 3
@@ -191,7 +191,7 @@ Phil suggested a mesh demonstration as a possible educational activity, subject 
 | H9 | Tom and committee | Review the eventual 2027 bonus-point inventory and decide which opportunities to pursue and who will cover them | Planned after rules publication; coordinator still needed | 50:25-51:11; 01:01:56-01:03:22 | [#70](https://github.com/tsayles/field-day-2027/issues/70) (rules inventory), [#58](https://github.com/tsayles/field-day-2027/issues/58) (coordination) |
 | H10 | Phil | Provide updates to the 15-meter station page, directly in GitHub or through Tom | Offered | 01:05:19-01:05:41 | [15-meter station notes](../../station-notes/15m/notes.md) |
 | H11 | Tom | Consider a December status-report preview and displaying the signup list at the January membership meeting | Proposed | 16:35-17:49 | Signup list: [#50](https://github.com/tsayles/field-day-2027/issues/50) |
-| H12 | Tom; participants reviewing | Circulate the minutes and action items; collect corrections and additions | Agreed; after the meeting | 01:09:25-01:09:43 | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
+| H12 | Tom; participants reviewing | Circulate the minutes and action items; collect corrections and additions | **Complete.** Circulated December 2; no corrections received | 01:09:25-01:09:43 | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
 
 ### Agent Actions
 
@@ -199,7 +199,7 @@ Agent drafts go to the listed reviewers.
 
 | ID | Deliverable | Human review / coordination | Basis and timing | Tracking |
 | --- | --- | --- | --- | --- |
-| A1 | Prepare detailed minutes with separate human and agent action lists | Tom and meeting participants | Meeting commitment at 01:09:25-01:09:43 and subsequent request; this draft prepared, review pending | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
+| A1 | Prepare detailed minutes with separate human and agent action lists | Tom and meeting participants | Meeting commitment at 01:09:25-01:09:43 and subsequent request; reviewed; no corrections received | [#67](https://github.com/tsayles/field-day-2027/issues/67) |
 | A2 | Draft the team-organized jobs catalog, explaining duties, shifts, location, skills/physical requirements, and available supervision; flag unknown details | Tom and past/current team leaders | Planned at 15:12-16:19; possible holiday work. Target: first draft by February club meeting | [#66](https://github.com/tsayles/field-day-2027/issues/66) |
 | A3 | Draft the Field Day Relay article and deliver it to Ross and Phil for review/editing before submission | Tom, Ross, and Phil | Agreed at 40:10-42:38; January or February issue | [#51](https://github.com/tsayles/field-day-2027/issues/51) |
 | A4 | Prepare proposed visitor-tent ambassador shift/detail updates and update the master list, team view, and statistics together | Tom and Toku | Proposed support for Tom's H7 action | [#34](https://github.com/tsayles/field-day-2027/issues/34) (coverage), [#50](https://github.com/tsayles/field-day-2027/issues/50) (signup list) |
