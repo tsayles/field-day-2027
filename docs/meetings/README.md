@@ -10,7 +10,7 @@ accommodate part-time volunteer schedules. Most work items span multiple sprints
 
 ## Upcoming Meeting
 
-- **December 16, 2026 at 8:00 PM Pacific** — next committee planning call.
+- **[January 6, 2027 at 8:00 PM Pacific](2027-01-06/2027-01-06-meeting-agenda.md)** — draft agenda for the Sprint 2 kickoff.
 
 ## Past Meetings & Debriefs
 
