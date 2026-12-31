@@ -25,10 +25,10 @@
 
 ### 2. Fort Flagler Special Activity Permit — Decision (15 min)
 
-Ross (W7ROV) asked on December 30 for permit follow-up and whether Scott (KC7SAG), the contact named in last year's packet, knows the current park contact.
+Scott (KC7SAG) filed the 2026 application and will prepare and submit the 2027 request after the new year ([#76](https://github.com/tsayles/field-day-2027/issues/76)).
 
-- **Confirm with Scott:** current park contact, 2027 application status, deadline, and fees. The June 26–28, 2026 packet called for submission at least 60 days ahead and listed a $45 application fee and $196.50 day-use fee. Those are historical terms, not confirmed for 2027.
-- **Decide:** name a permit owner and authorized signatory, and set a submission target against the confirmed deadline.
+- **Confirm with Scott:** current park contact, 2027 application form and status, deadline, and fees. The June 26–28, 2026 packet called for submission at least 60 days ahead and listed a $45 application fee and $196.50 day-use fee. Those are historical terms, not confirmed for 2027.
+- **Decide:** confirm who is authorized to sign the application and agree on a submission target, subject to the park's 2027 deadline.
 - **Assign application materials:** an updated site/activity map and a liability certificate covering the 2027 event. The supplied policy ends January 1, 2027; verify the park's additional-insured requirements.
 - **Verify site plan and conditions:** approved operating sites and setup/overnight access; vehicle and trailer access; no ground disturbance and use of weighted anchors; tent and accessible portable toilet locations and counts; site protection and cleanup. Confirm the toilet count rather than relying on conflicting 2026 figures.
 
